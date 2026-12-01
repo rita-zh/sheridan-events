@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T19:11:01+00:00",
-  "generated_at": "2026-11-29T19:11:01+00:00",
+  "last_updated": "2026-12-01T00:01:48+00:00",
+  "generated_at": "2026-12-01T00:01:48+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-11-29T19:11:01+00:00",
-      "last_success": "2026-11-29T19:11:01+00:00",
+      "last_attempt": "2026-12-01T00:01:48+00:00",
+      "last_success": "2026-12-01T00:01:48+00:00",
       "status": "ok",
       "error": null,
       "count": 4
@@ -15,17 +15,17 @@
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-11-29T19:11:01+00:00",
-      "last_success": "2026-11-29T19:11:01+00:00",
+      "last_attempt": "2026-12-01T00:01:48+00:00",
+      "last_success": "2026-12-01T00:01:48+00:00",
       "status": "ok",
       "error": null,
-      "count": 13
+      "count": 16
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-11-29T19:11:01+00:00",
-      "last_success": "2026-11-29T19:11:01+00:00",
+      "last_attempt": "2026-12-01T00:01:48+00:00",
+      "last_success": "2026-12-01T00:01:48+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,8 +33,8 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-11-29T19:11:01+00:00",
-      "last_success": "2026-11-29T19:11:01+00:00",
+      "last_attempt": "2026-12-01T00:01:48+00:00",
+      "last_success": "2026-12-01T00:01:48+00:00",
       "status": "ok",
       "error": null,
       "count": 1
@@ -42,8 +42,8 @@
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-11-29T19:11:01+00:00",
-      "last_success": "2026-11-29T19:11:01+00:00",
+      "last_attempt": "2026-12-01T00:01:48+00:00",
+      "last_success": "2026-12-01T00:01:48+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,14 +51,14 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-11-29T19:11:01+00:00",
-      "last_success": "2026-11-29T19:11:01+00:00",
+      "last_attempt": "2026-12-01T00:01:48+00:00",
+      "last_success": "2026-12-01T00:01:48+00:00",
       "status": "ok",
       "error": null,
       "count": 5
     }
   },
-  "count": 30,
+  "count": 33,
   "events": [
     {
       "id": "sheridan-navigating-osap-winter",
@@ -112,62 +112,6 @@
       "time": "1:00 PM",
       "venue": "Online",
       "time_24h": "13:00"
-    },
-    {
-      "id": "clubs-338513",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "title": "Zine Binding Workshop",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338513",
-      "image_url": "https://static.campuslabsengage.com/discovery/images/events/learning.jpg",
-      "list_date_box": {
-        "month": "Nov",
-        "day": "30"
-      },
-      "excerpt": "Come join Zine Club and The Fashion & Sewing Club in this mini-workshop on how to create a mini zine, and how to bind it together with sewing materials! Materials will be provided alongside snacks &…",
-      "last_occurrence_ends_at": "2026-12-01T02:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-11-30",
-          "date_text": "Monday, November 30, 2026",
-          "time_12h": "6:00 PM",
-          "time_24h": "18:00"
-        }
-      ],
-      "address": {
-        "venue": "G102 at Sheridan College - Trafalgar Campus",
-        "lines": [
-          "G102 at Sheridan College - Trafalgar Campus"
-        ],
-        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
-      },
-      "categories": [
-        "Workshop",
-        "Thoughtful Learning"
-      ],
-      "tags": [
-        "Free Food",
-        "ZINE CLUB (Trafalgar)",
-        "The Fashion & Sewing Club (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Zine%20Binding%20Workshop&dates=20261130T230000Z/20261201T020000Z&location=G102%20at%20Sheridan%20College%20-%20Trafalgar%20Campus",
-      "ics_url": null,
-      "description": "Come join Zine Club and The Fashion & Sewing Club in this mini-workshop on how to create a mini zine, and how to bind it together with sewing materials! Materials will be provided alongside snacks & drinks! Spots are first come, first serve.",
-      "engage_id": "338513",
-      "organizations": [
-        "ZINE CLUB (Trafalgar)",
-        "The Fashion & Sewing Club (Trafalgar)"
-      ],
-      "rsvp_total": 2,
-      "is_online": false,
-      "month": "Nov",
-      "day": "30",
-      "time": "6:00 PM",
-      "venue": "G102 at Sheridan College - Trafalgar Campus",
-      "time_24h": "18:00"
     },
     {
       "id": "ssu-winter-market-december-2026",
@@ -365,6 +309,59 @@
       "time_24h": "12:00"
     },
     {
+      "id": "clubs-339013",
+      "source": "clubs",
+      "source_name": "Sheridan Clubs",
+      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "title": "Sheridan Animal Health Society: \"Cookies for Cats\"",
+      "url": "https://sheridancollege.campuslabs.ca/engage/event/339013",
+      "image_url": "https://static.campuslabsengage.com/discovery/images/events/fundraising.jpg",
+      "list_date_box": {
+        "month": "Dec",
+        "day": "2"
+      },
+      "excerpt": "\"Cookies for Cats\" The Sheridan Animal Health Society (SAHS) would like to host a one-day cookie booth event selling Sweet Lou's Cookies (Waterloo), with the proceeds going to Pet Patrol Waterloo, a…",
+      "last_occurrence_ends_at": "2026-12-02T21:30:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-02",
+          "date_text": "Wednesday, December 2, 2026",
+          "time_12h": "1:30 PM",
+          "time_24h": "13:30"
+        }
+      ],
+      "address": {
+        "venue": "Sheridan College - Davis Campus",
+        "lines": [
+          "Sheridan College - Davis Campus"
+        ],
+        "map_url": "http://maps.google.com?q=43.65599,-79.7372"
+      },
+      "categories": [
+        "Fundraiser",
+        "Fundraising"
+      ],
+      "tags": [
+        "Sheridan Animal Health Society"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Sheridan%20Animal%20Health%20Society%3A%20%22Cookies%20for%20Cats%22&dates=20261202T183000Z/20261202T213000Z&location=Sheridan%20College%20-%20Davis%20Campus",
+      "ics_url": null,
+      "description": "\"Cookies for Cats\"\nThe Sheridan Animal Health Society (SAHS) would like to host a one-day cookie booth event selling Sweet Lou's Cookies (Waterloo), with the proceeds going to Pet Patrol Waterloo, a volunteer-run cat rescue. The booth would run on December 2nd, 2026 at the Davis campus. This is SAHS's first fundraising event and a chance to put the club in front of students while supporting animal welfare.",
+      "engage_id": "339013",
+      "organizations": [
+        "Sheridan Animal Health Society"
+      ],
+      "rsvp_total": 0,
+      "is_online": false,
+      "month": "Dec",
+      "day": "2",
+      "time": "1:30 PM",
+      "venue": "Sheridan College - Davis Campus",
+      "time_24h": "13:30"
+    },
+    {
       "id": "clubs-338313",
       "source": "clubs",
       "source_name": "Sheridan Clubs",
@@ -426,7 +423,7 @@
       "end_date": "2026-12-03",
       "title": "The Vault",
       "url": "https://sheridancollege.campuslabs.ca/engage/event/338711",
-      "image_url": "https://static.campuslabsengage.com/discovery/images/events/learning.jpg",
+      "image_url": "https://se-images.campuslabs.ca/clink/images/f1d1c0c3-30a9-4aed-9544-1d4de65910b95bf5183f-34e0-4ec8-818a-9722d5fdadae.png?preset=med-w",
       "list_date_box": {
         "month": "Dec",
         "day": "3"
@@ -517,6 +514,62 @@
       "day": "3",
       "time": "6:00 PM",
       "venue": "Trafalgar Campus",
+      "time_24h": "18:00"
+    },
+    {
+      "id": "clubs-338513",
+      "source": "clubs",
+      "source_name": "Sheridan Clubs",
+      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "title": "Zine Binding Workshop",
+      "url": "https://sheridancollege.campuslabs.ca/engage/event/338513",
+      "image_url": "https://static.campuslabsengage.com/discovery/images/events/learning.jpg",
+      "list_date_box": {
+        "month": "Dec",
+        "day": "3"
+      },
+      "excerpt": "Come join Zine Club and The Fashion & Sewing Club in this mini-workshop on how to create a mini zine, and how to bind it together with sewing materials! Materials will be provided alongside snacks &…",
+      "last_occurrence_ends_at": "2026-12-04T02:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-03",
+          "date_text": "Thursday, December 3, 2026",
+          "time_12h": "6:00 PM",
+          "time_24h": "18:00"
+        }
+      ],
+      "address": {
+        "venue": "G102 at Sheridan College - Trafalgar Campus",
+        "lines": [
+          "G102 at Sheridan College - Trafalgar Campus"
+        ],
+        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
+      },
+      "categories": [
+        "Workshop",
+        "Thoughtful Learning"
+      ],
+      "tags": [
+        "Free Food",
+        "ZINE CLUB (Trafalgar)",
+        "The Fashion & Sewing Club (Trafalgar)"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Zine%20Binding%20Workshop&dates=20261203T230000Z/20261204T020000Z&location=G102%20at%20Sheridan%20College%20-%20Trafalgar%20Campus",
+      "ics_url": null,
+      "description": "Come join Zine Club and The Fashion & Sewing Club in this mini-workshop on how to create a mini zine, and how to bind it together with sewing materials! Materials will be provided alongside snacks & drinks! Spots are first come, first serve.",
+      "engage_id": "338513",
+      "organizations": [
+        "ZINE CLUB (Trafalgar)",
+        "The Fashion & Sewing Club (Trafalgar)"
+      ],
+      "rsvp_total": 3,
+      "is_online": false,
+      "month": "Dec",
+      "day": "3",
+      "time": "6:00 PM",
+      "venue": "G102 at Sheridan College - Trafalgar Campus",
       "time_24h": "18:00"
     },
     {
@@ -1106,6 +1159,61 @@
       "time_24h": "10:00"
     },
     {
+      "id": "clubs-339012",
+      "source": "clubs",
+      "source_name": "Sheridan Clubs",
+      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "title": "Open Mic and Trivia with the Music Club",
+      "url": "https://sheridancollege.campuslabs.ca/engage/event/339012",
+      "image_url": "https://se-images.campuslabs.ca/clink/images/dbe49837-cff3-4ba4-ae52-d3103d59456454cf045f-681b-4484-9b1b-e4a49baf4888.png?preset=med-w",
+      "list_date_box": {
+        "month": "Dec",
+        "day": "14"
+      },
+      "excerpt": "Join the Playback Club for a night of music and holiday cheer! We'll be hosting a casual open mic for people to show off their skills (doesn't have to be music - any skill is welcome!) and do some…",
+      "last_occurrence_ends_at": "2026-12-15T01:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-14",
+          "date_text": "Monday, December 14, 2026",
+          "time_12h": "6:00 PM",
+          "time_24h": "18:00"
+        }
+      ],
+      "address": {
+        "venue": "Room G102",
+        "lines": [
+          "Room G102"
+        ],
+        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
+      },
+      "categories": [
+        "Performance",
+        "Social",
+        "Arts"
+      ],
+      "tags": [
+        "Free Food",
+        "Sheridan Music Club (Trafalgar)"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Open%20Mic%20and%20Trivia%20with%20the%20Music%20Club&dates=20261214T230000Z/20261215T010000Z&location=Room%20G102",
+      "ics_url": null,
+      "description": "Join the Playback Club for a night of music and holiday cheer! We'll be hosting a casual open mic for people to show off their skills (doesn't have to be music - any skill is welcome!) and do some musical trivia!",
+      "engage_id": "339012",
+      "organizations": [
+        "Sheridan Music Club (Trafalgar)"
+      ],
+      "rsvp_total": 3,
+      "is_online": false,
+      "month": "Dec",
+      "day": "14",
+      "time": "6:00 PM",
+      "venue": "Room G102",
+      "time_24h": "18:00"
+    },
+    {
       "id": "radio-slr-volunteer-meeting-2026-12-16",
       "source": "radio",
       "source_name": "SheridanLife Radio",
@@ -1202,6 +1310,59 @@
       "time": "11:00 AM",
       "venue": "Clubs Room - HMC C202",
       "time_24h": "11:00"
+    },
+    {
+      "id": "clubs-339034",
+      "source": "clubs",
+      "source_name": "Sheridan Clubs",
+      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "title": "Cozy Book Drive + Swap",
+      "url": "https://sheridancollege.campuslabs.ca/engage/event/339034",
+      "image_url": "https://static.campuslabsengage.com/discovery/images/events/social.jpg",
+      "list_date_box": {
+        "month": "Dec",
+        "day": "17"
+      },
+      "excerpt": "Join us for a cozy book drive where you can come swap books with fellow book lovers that you think they would like! All kinds of books are welcomed, from horror and fantasy, to non-fiction and Nat…",
+      "last_occurrence_ends_at": "2026-12-18T00:30:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-17",
+          "date_text": "Thursday, December 17, 2026",
+          "time_12h": "5:00 PM",
+          "time_24h": "17:00"
+        }
+      ],
+      "address": {
+        "venue": "Sheridan College, Trafalgar Campus",
+        "lines": [
+          "Sheridan College, Trafalgar Campus"
+        ],
+        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
+      },
+      "categories": [
+        "Academic/Educational",
+        "Social"
+      ],
+      "tags": [
+        "Maker Lounge (Trafalgar)"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Cozy%20Book%20Drive%20%2B%20Swap&dates=20261217T220000Z/20261218T003000Z&location=Sheridan%20College%2C%20Trafalgar%20Campus",
+      "ics_url": null,
+      "description": "Join us for a cozy book drive where you can come swap books with fellow book lovers that you think they would like! All kinds of books are welcomed, from horror and fantasy, to non-fiction and Nat Geographic. We'd love to read them all! You can also come donate books you don't need/want anymore. Books that are donated will be donated to a charity or library where kids and youth will be able to read over the Winter Break.",
+      "engage_id": "339034",
+      "organizations": [
+        "Maker Lounge (Trafalgar)"
+      ],
+      "rsvp_total": 0,
+      "is_online": false,
+      "month": "Dec",
+      "day": "17",
+      "time": "5:00 PM",
+      "venue": "Sheridan College, Trafalgar Campus",
+      "time_24h": "17:00"
     },
     {
       "id": "clubs-338695",

@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T00:01:48+00:00",
-  "generated_at": "2026-12-01T00:01:48+00:00",
+  "last_updated": "2026-12-02T08:53:58+00:00",
+  "generated_at": "2026-12-02T08:53:58+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-01T00:01:48+00:00",
-      "last_success": "2026-12-01T00:01:48+00:00",
+      "last_attempt": "2026-12-02T08:53:58+00:00",
+      "last_success": "2026-12-02T08:53:58+00:00",
       "status": "ok",
       "error": null,
-      "count": 4
+      "count": 3
     },
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-01T00:01:48+00:00",
-      "last_success": "2026-12-01T00:01:48+00:00",
+      "last_attempt": "2026-12-02T08:53:58+00:00",
+      "last_success": "2026-12-02T08:53:58+00:00",
       "status": "ok",
       "error": null,
-      "count": 16
+      "count": 15
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-01T00:01:48+00:00",
-      "last_success": "2026-12-01T00:01:48+00:00",
+      "last_attempt": "2026-12-02T08:53:58+00:00",
+      "last_success": "2026-12-02T08:53:58+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,8 +33,8 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-01T00:01:48+00:00",
-      "last_success": "2026-12-01T00:01:48+00:00",
+      "last_attempt": "2026-12-02T08:53:58+00:00",
+      "last_success": "2026-12-02T08:53:58+00:00",
       "status": "ok",
       "error": null,
       "count": 1
@@ -42,8 +42,8 @@
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-01T00:01:48+00:00",
-      "last_success": "2026-12-01T00:01:48+00:00",
+      "last_attempt": "2026-12-02T08:53:58+00:00",
+      "last_success": "2026-12-02T08:53:58+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,14 +51,14 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-01T00:01:48+00:00",
-      "last_success": "2026-12-01T00:01:48+00:00",
+      "last_attempt": "2026-12-02T08:53:58+00:00",
+      "last_success": "2026-12-02T08:53:58+00:00",
       "status": "ok",
       "error": null,
       "count": 5
     }
   },
-  "count": 33,
+  "count": 31,
   "events": [
     {
       "id": "sheridan-navigating-osap-winter",
@@ -112,155 +112,6 @@
       "time": "1:00 PM",
       "venue": "Online",
       "time_24h": "13:00"
-    },
-    {
-      "id": "ssu-winter-market-december-2026",
-      "source": "ssu",
-      "source_name": "SSU",
-      "source_url": "https://www.thessu.ca/events",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-04",
-      "title": "SSU Winter Market (All Campuses)",
-      "url": "https://www.thessu.ca/ssu-events/winter-market-december-2026",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1794848344594-8H1I7FSXEYQ7XBUE3XP8/Winter+Market_Square+%281%29.png?format=750w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "1"
-      },
-      "excerpt": "As winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.",
-      "last_occurrence_ends_at": "2026-12-04T19:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-01",
-          "date_text": "Tuesday, December 1, 2026",
-          "time_12h": "11:00 AM",
-          "time_24h": "11:00"
-        }
-      ],
-      "address": {
-        "venue": "ALL CAMPUSES",
-        "lines": [
-          "ALL CAMPUSES"
-        ],
-        "map_url": "http://maps.google.com?q=43.4690663,-79.70004109999999"
-      },
-      "categories": [
-        "All campuses",
-        "FREE"
-      ],
-      "tags": [
-        "winter market"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Winter%20Market%20%28All%20Campuses%29&dates=20261201T160000Z/20261204T190000Z&location=ALL%20CAMPUSES",
-      "ics_url": "https://www.thessu.ca/ssu-events/winter-market-december-2026?format=ical",
-      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students Only\nCozy Drinks, Treasured Finds & Gingerbread Dreams❄️\nAs winter drapes the campus in frost and the days grow soft and short, the SSU invites you into a pocket of seasonal enchantment - our very first Winter Market. ❄️\nDecember 1st December 3rd December 4th\nWander from table to table with a steaming cup from SSU Hungry Café warming your hands. Linger among the treasures of SSU Thrift, or stroll the bountiful stalls of the Farmers Market, and lose yourself in the quiet joy of crafting and building your very own gingerbread house, piece by piece. Good company, golden finds, and winter magic all gather here in one glittering celebration. ☃️\nWho Are We Partnering With?\nHere’s What You Should Know About SSU Winter Market (ALL CAMPUSES)\nThis free, drop-in event is happening from 11:00 AM to 2:00 PM across all campuses: ⭐️ December 1st - C-wing 1st Floor, HMC Campus ⭐️ December 3rd - The Den, Davis Campus ⭐️ December 4th - The Marquee, Trafalgar Campus\nOpen to Sheridan Students Only\nThis is a drop-in event; no registration or tickets are required\nRexall will be present to administer Flu shots. No sign-up needed\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nWhat Can I Expect At The Winter Market? Sip on hot and cozy drinks from the SSU Hungry Café. ☕️ Get fresh & local goods from the Farmers Market.🍓 Browse secondhand finds and treasures at SSU Thrift. 👗 Build & decorate your gingerbread house. 🍪 Get creative with hands-on crafts with your winter gloves. 🧤 Rexall will be administering flu shots at one of the booths. No sign-up required! 💉 Try your luck and win one of the raffles: 🐝 A Backed By Bees Gift basket 🏀 2 Raptors tickets 🎫 2 ROM tickets 🍔 Burger Factory coupons 💪 A 5-class pass to Othership 🛍️ A SSU swag bag\nWhat Can I Expect At The Winter Market?\nSip on hot and cozy drinks from the SSU Hungry Café. ☕️\nGet fresh & local goods from the Farmers Market.🍓\nBrowse secondhand finds and treasures at SSU Thrift. 👗\nBuild & decorate your gingerbread house. 🍪\nGet creative with hands-on crafts with your winter gloves. 🧤\nRexall will be administering flu shots at one of the booths. No sign-up required! 💉 Try your luck and win one of the raffles: 🐝 A Backed By Bees Gift basket 🏀 2 Raptors tickets 🎫 2 ROM tickets 🍔 Burger Factory coupons 💪 A 5-class pass to Othership 🛍️ A SSU swag bag\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nCalling all Sheridan Students to showcase their talent and stand a chance to win up to $100 at the Spotlight Open Mic happening on December 1st, 2026, at The Marquee (TRAF). Limited spots available. Register Now! What better than the holiday season to enjoy of spectacular performances! 🎤\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
-      "month": "Dec",
-      "day": "1",
-      "time": "11:00 AM",
-      "venue": "ALL CAMPUSES",
-      "time_24h": "11:00"
-    },
-    {
-      "id": "clubs-338018",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "title": "re:Invent Watch Party",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338018",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/6dd9999b-da5d-4dfc-ba2e-6430aa909b2c69368acf-b45c-46a7-a34e-f7f84be38fd2.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "1"
-      },
-      "excerpt": "The AWS Student Builder Group is co-hosting this event with external collaborators: the AWS Toronto User Group, the AWS Mississauga User Group, and the AWS User Group Women in Tech Ontario. Join us…",
-      "last_occurrence_ends_at": "2026-12-02T01:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-01",
-          "date_text": "Tuesday, December 1, 2026",
-          "time_12h": "5:00 PM",
-          "time_24h": "17:00"
-        }
-      ],
-      "address": {
-        "venue": "Sheridan College - HMC Campus (room C506, booking to be confirmed)",
-        "lines": [
-          "Sheridan College - HMC Campus (room C506, booking to be confirmed)"
-        ],
-        "map_url": "http://maps.google.com?q=Sheridan%20College%20-%20HMC%20Campus%20%28room%20C506%2C%20booking%20to%20be%20confirmed%29"
-      },
-      "categories": [
-        "Social"
-      ],
-      "tags": [
-        "Free Food",
-        "AWS Student Builder Group"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=re%3AInvent%20Watch%20Party&dates=20261201T220000Z/20261202T010000Z&location=Sheridan%20College%20-%20HMC%20Campus%20%28room%20C506%2C%20booking%20to%20be%20confirmed%29",
-      "ics_url": null,
-      "description": "The AWS Student Builder Group is co-hosting this event with external collaborators: the AWS Toronto User Group, the AWS Mississauga User Group, and the AWS User Group Women in Tech Ontario. Join us for an AWS re:Invent 2026 watch party where attendees will catch the re:Invent replay together and get the latest AWS announcements, real customer stories, and insights on cloud, security, and AI as a local community event. The goal of the event is collaboration with the Toronto user group, the Mississauga user group, and Women in Tech.",
-      "engage_id": "338018",
-      "organizations": [
-        "AWS Student Builder Group"
-      ],
-      "rsvp_total": 2,
-      "is_online": false,
-      "month": "Dec",
-      "day": "1",
-      "time": "5:00 PM",
-      "venue": "Sheridan College - HMC Campus (room C506, booking to be confirmed)",
-      "time_24h": "17:00"
-    },
-    {
-      "id": "ssu-spotlight-traf-december-2026",
-      "source": "ssu",
-      "source_name": "SSU",
-      "source_url": "https://www.thessu.ca/events",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "title": "Spotlight (TRAF)",
-      "url": "https://www.thessu.ca/ssu-events/spotlight-traf-december-2026",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1789744507053-9M03G57ZZX4E22OY1YOD/Spotlight_Square.jpg?format=750w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "1"
-      },
-      "excerpt": "Calling all Sheridan Students to showcase their talent and stand a chance to win up to $100 at the Spotlight Open Mic happening on December 1st, 2026, at The Marquee (TRAF). Limited spots available. Register Now! What better than the holiday season to enjoy of spectacular performances! 🎤",
-      "last_occurrence_ends_at": "2026-12-02T03:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-01",
-          "date_text": "Tuesday, December 1, 2026",
-          "time_12h": "7:00 PM",
-          "time_24h": "19:00"
-        }
-      ],
-      "address": {
-        "venue": "The Marquee",
-        "lines": [
-          "The Marquee",
-          "1430 Trafalgar Rd",
-          "Oakville, ON, L6H 2L1"
-        ],
-        "map_url": "http://maps.google.com?q=43.46912090483715,-79.70000891349181"
-      },
-      "categories": [
-        "FREE",
-        "The Marquee"
-      ],
-      "tags": [
-        "spotlight"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Spotlight%20%28TRAF%29&dates=20261202T000000Z/20261202T030000Z&location=The%20Marquee%2C%201430%20Trafalgar%20Rd%2C%20Oakville%2C%20ON%2C%20L6H%202L1",
-      "ics_url": "https://www.thessu.ca/ssu-events/spotlight-traf-december-2026?format=ical",
-      "description": "REGISTER NOW | FREE EVENT | All Ages | Sheridan Students, Staff, Faculty & Guests\nShow Your Talent On Stage! 🎤🎩🎸\nAttention all Sheridan superstars! 📣✨ It’s your time to shine because Spotlight is back for a night full of incredible shows and talented performers. What better way to kick off the holiday season than by enjoying some amazing performances? ✨\nDecember 1st\nAre you a showstopper? Showcase your astounding talent and get a chance to win a $100 prize*. 🏆 The mics are on. The stage is ready. Join and be the star of the night 🌟 LIMITED SPOTS ONLY, so don’t forget to sign up!\nOnce you sign up, your spot is secured!\nHere’s What You Should Know About Spotlight (TRAF)\nThis event will take place on Tuesday, December 1st, in The Marquee at the Trafalgar Campus from 7:00 PM to 10:00 PM.\nOpen to Sheridan Students, Staff and Faculty & Guests\nIf you are signing up with a full band please email kimberly.moreira@sheridancollege.ca since we can only accommodate bands on certain occasions.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact\nkimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nCalling all Sheridan Students to showcase their talent and stand a chance to win up to $100 at the Spotlight Open Mic happening on December 1st, 2026, at The Marquee (TRAF). Limited spots available. Register Now! What better than the holiday season to enjoy of spectacular performances! 🎤\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
-      "month": "Dec",
-      "day": "1",
-      "time": "7:00 PM",
-      "venue": "The Marquee",
-      "time_24h": "19:00"
     },
     {
       "id": "radio-slr-volunteer-meeting-2026-12-02",
@@ -353,7 +204,7 @@
       "organizations": [
         "Sheridan Animal Health Society"
       ],
-      "rsvp_total": 0,
+      "rsvp_total": 1,
       "is_online": false,
       "month": "Dec",
       "day": "2",
@@ -406,13 +257,60 @@
       "organizations": [
         "Diversity in Animation: WIA Sheridan (Trafalgar)"
       ],
-      "rsvp_total": 13,
+      "rsvp_total": 15,
       "is_online": false,
       "month": "Dec",
       "day": "2",
       "time": "7:00 PM",
       "venue": "Trafalgar Campus J102",
       "time_24h": "19:00"
+    },
+    {
+      "id": "ssu-winter-market-december-2026",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-04",
+      "title": "SSU Winter Market (All Campuses)",
+      "url": "https://www.thessu.ca/ssu-events/winter-market-december-2026",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1794848344594-8H1I7FSXEYQ7XBUE3XP8/Winter+Market_Square+%281%29.png?format=750w",
+      "list_date_box": {
+        "month": "Dec",
+        "day": "3"
+      },
+      "excerpt": "As winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.",
+      "last_occurrence_ends_at": "2026-12-04T19:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-03",
+          "date_text": "Thursday, December 3, 2026",
+          "time_12h": "11:00 AM",
+          "time_24h": "11:00"
+        }
+      ],
+      "address": {
+        "venue": "ALL CAMPUSES",
+        "lines": [
+          "ALL CAMPUSES"
+        ],
+        "map_url": "http://maps.google.com?q=43.4690663,-79.70004109999999"
+      },
+      "categories": [
+        "All campuses",
+        "FREE"
+      ],
+      "tags": [
+        "winter market"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Winter%20Market%20%28All%20Campuses%29&dates=20261203T160000Z/20261204T190000Z&location=ALL%20CAMPUSES",
+      "ics_url": "https://www.thessu.ca/ssu-events/winter-market-december-2026?format=ical",
+      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students Only\nCozy Drinks, Treasured Finds & Gingerbread Dreams❄️\nAs winter drapes the campus in frost and the days grow soft and short, the SSU invites you into a pocket of seasonal enchantment - our very first Winter Market. ❄️\nDecember 3rd December 4th\nWander from table to table with a steaming cup from SSU Hungry Café warming your hands. Linger among the treasures of SSU Thrift, or stroll the bountiful stalls of the Farmers Market, and lose yourself in the quiet joy of crafting and building your very own gingerbread house, piece by piece. Good company, golden finds, and winter magic all gather here in one glittering celebration. ☃️\nWho Are We Partnering With?\nHere’s What You Should Know About SSU Winter Market (ALL CAMPUSES)\nThis free, drop-in event is happening from 11:00 AM to 2:00 PM across all campuses: ⭐️ December 1st - C-wing 1st Floor, HMC Campus ⭐️ December 3rd - The Den, Davis Campus ⭐️ December 4th - The Marquee, Trafalgar Campus\nOpen to Sheridan Students Only\nThis is a drop-in event; no registration or tickets are required\nRexall will be present to administer Flu shots. No sign-up needed\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nWhat Can I Expect At The Winter Market? Sip on hot and cozy drinks from the SSU Hungry Café. ☕️ Get fresh & local goods from the Farmers Market.🍓 Browse secondhand finds and treasures at SSU Thrift. 👗 Build & decorate your gingerbread house. 🍪 Get creative with hands-on crafts with your winter gloves. 🧤 Rexall will be administering flu shots at one of the booths. No sign-up required! 💉 Try your luck and win one of the raffles: 🐝 A Backed By Bees Gift basket 🏀 2 Raptors tickets 🎫 2 ROM tickets 🍔 Burger Factory coupons 💪 A 5-class pass to Othership 🛍️ A SSU swag bag\nWhat Can I Expect At The Winter Market?\nSip on hot and cozy drinks from the SSU Hungry Café. ☕️\nGet fresh & local goods from the Farmers Market.🍓\nBrowse secondhand finds and treasures at SSU Thrift. 👗\nBuild & decorate your gingerbread house. 🍪\nGet creative with hands-on crafts with your winter gloves. 🧤\nRexall will be administering flu shots at one of the booths. No sign-up required! 💉 Try your luck and win one of the raffles: 🐝 A Backed By Bees Gift basket 🏀 2 Raptors tickets 🎫 2 ROM tickets 🍔 Burger Factory coupons 💪 A 5-class pass to Othership 🛍️ A SSU swag bag\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Dec",
+      "day": "3",
+      "time": "11:00 AM",
+      "venue": "ALL CAMPUSES",
+      "time_24h": "11:00"
     },
     {
       "id": "clubs-338711",
@@ -462,7 +360,7 @@
         "Launchpad (HMC)",
         "Sheridan Finance Club (HMC)"
       ],
-      "rsvp_total": 1,
+      "rsvp_total": 2,
       "is_online": false,
       "month": "Dec",
       "day": "3",
@@ -564,7 +462,7 @@
         "ZINE CLUB (Trafalgar)",
         "The Fashion & Sewing Club (Trafalgar)"
       ],
-      "rsvp_total": 3,
+      "rsvp_total": 6,
       "is_online": false,
       "month": "Dec",
       "day": "3",
@@ -612,7 +510,7 @@
       "tags": [],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Desi%20Jam%20%28DAV%29&dates=20261204T020000Z/20261204T060000Z&location=The%20Den%2C%20Davis%20Campus%2C%207899%20McLaughlin%20Road%20South%2C%20Brampton%2C%20ON%2C%20L6Y%205H9",
       "ics_url": "https://www.thessu.ca/ssu-events/desi-jam-december-2026?format=ical",
-      "description": "GET YOUR TICKETS NOW | $10/ticket | All-Ages | Sheridan Students ONLY | Each attendee must have their own ticket\nDance the Night Away at Desi Jam 🎶🕺\nDesi Jam is back! Join us for a fun, magical evening of Bollywood and Punjabi hits, plus high-energy South Indian, North-East, and Urban Desi and hip-hop tracks, all playing under the lights of The Den. 🎶\nDecember 3rd\nLive entertainment from Sheridan Alumni Bhangra Dance Team and DJ Pulse Toronto will keep the dance floor moving all night. Food and non-alcoholic drinks are free, so all that’s left to do is bring your best moves and good vibes. Grab your tickets now! 🎟️\nMEET DJ PULSE TORONTO\nSpecializing in Bollywood Music, DJ Pulse Toronto has been part of Movie Productions & Official after-party DJ of various Bollywood movies such as 'Once Upon A Time In Mumbai - Doobara, Gunday and Aiyaary. He has performed in various nightclubs across Dubai, Oman, Bahrain, Qatar, India and Canada. He has also been featured as a guest DJ on local radio & FM stations in the Middle East. Additionally, he has performed with most of the top DJs of India.\nHere’s What You Should Know About Desi Jam (DAV)\nThis event will take place on Thursday, December 3rd, 2026, at The Den on Davis Campus from 9:00 PM to 1:00 AM.\nSheridan students must bring their Onecard.\nEvery attendee must have purchased tickets.\nNO BAGS – Coat check is mandatory & no backpacks will be allowed inside the venue. No exceptions. ( No bags will be stored in coat check, and the SSU is not responsible for helping you figure out what to do with your bags ). Small purses/crossbody bags are allowed and will be searched by security.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nCalling all Sheridan Students to showcase their talent and stand a chance to win up to $100 at the Spotlight Open Mic happening on December 1st, 2026, at The Marquee (TRAF). Limited spots available. Register Now! What better than the holiday season to enjoy of spectacular performances! 🎤\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "description": "GET YOUR TICKETS NOW | $10/ticket | All-Ages | Sheridan Students ONLY | Each attendee must have their own ticket\nDance the Night Away at Desi Jam 🎶🕺\nDesi Jam is back! Join us for a fun, magical evening of Bollywood and Punjabi hits, plus high-energy South Indian, North-East, and Urban Desi and hip-hop tracks, all playing under the lights of The Den. 🎶\nDecember 3rd\nLive entertainment from Sheridan Alumni Bhangra Dance Team and DJ Pulse Toronto will keep the dance floor moving all night. Food and non-alcoholic drinks are free, so all that’s left to do is bring your best moves and good vibes. Grab your tickets now! 🎟️\nMEET DJ PULSE TORONTO\nSpecializing in Bollywood Music, DJ Pulse Toronto has been part of Movie Productions & Official after-party DJ of various Bollywood movies such as 'Once Upon A Time In Mumbai - Doobara, Gunday and Aiyaary. He has performed in various nightclubs across Dubai, Oman, Bahrain, Qatar, India and Canada. He has also been featured as a guest DJ on local radio & FM stations in the Middle East. Additionally, he has performed with most of the top DJs of India.\nHere’s What You Should Know About Desi Jam (DAV)\nThis event will take place on Thursday, December 3rd, 2026, at The Den on Davis Campus from 9:00 PM to 1:00 AM.\nSheridan students must bring their Onecard.\nEvery attendee must have purchased tickets.\nNO BAGS – Coat check is mandatory & no backpacks will be allowed inside the venue. No exceptions. ( No bags will be stored in coat check, and the SSU is not responsible for helping you figure out what to do with your bags ). Small purses/crossbody bags are allowed and will be searched by security.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
       "month": "Dec",
       "day": "3",
       "time": "9:00 PM",
@@ -664,7 +562,7 @@
       "organizations": [
         "ADHD Club Sheridan (All-Campus)"
       ],
-      "rsvp_total": 13,
+      "rsvp_total": 14,
       "is_online": false,
       "month": "Dec",
       "day": "4",
@@ -1151,7 +1049,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%2012th%20Annual%20Family%20Holiday%20Party&dates=20261212T150000Z/20261212T190000Z&location=HMC%20C-Wing%2C%20first%20floor%2C%204180%20Duke%20of%20York%20Boulevard%2C%20Mississauga%2C%20ON%2C%20L5B%203W3",
       "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-12th-annual-family-holiday-party-2026?format=ical",
-      "description": "REGISTER NOW | FREE EVENT | All Ages | Sheridan Students, Staff, Faculty & Guest | Registration deadline is Friday, December 4th, 2026.\nCelebrate the holidays with the SSU 🎄\n’Tis the season to spread some joy and celebrate the holidays! Join us for a morning filled with delicious brunch, festive treats, holiday fun, and who knows, maybe a surprise guest or two 👀 🎅 Get into the holiday spirit, share some festive cheer, and make magical memories with us! ❣️🎄\nDecember 12th\nOur 12th annual holiday party is all about spreading happiness and making little ones smile! If you have little Santa helpers ages 0–10, be sure to register and fill out the form by December 4th so they can receive a special holiday gift from Santa himself! 🎁\nHere’s What You Should Know About SSU Presents: 12th Annual Family Holiday Party\nThis event will take place on Tuesday, December 12th, in the C-Wing, first floor of the HMC Campus from 10:00 AM to 2:00 PM.\nOpen to Sheridan Students, Staff, Faculty & up to four guest.\nAll Sheridan students must bring their OneCard.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nWhat To Expect At the 12th Annual Family Holiday Party! The opportunity to take photos with Santa Claus. 📸 Caricature & face painting artists 🧑‍🎨 Christmas magic show 🪄 Live Carolers singing your favourite Holiday tunes 🎶. Arts and Crafts for All Ages. 🎨 Full-catered meal from the North Pole Kitchen ️🎅 Surprise Gifts.\nWhat To Expect At the 12th Annual Family Holiday Party!\nThe opportunity to take photos with Santa Claus. 📸\nCaricature & face painting artists 🧑‍🎨\nChristmas magic show 🪄\nLive Carolers singing your favourite Holiday tunes 🎶.\nArts and Crafts for All Ages. 🎨\nFull-catered meal from the North Pole Kitchen ️🎅\nSurprise Gifts.\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nCalling all Sheridan Students to showcase their talent and stand a chance to win up to $100 at the Spotlight Open Mic happening on December 1st, 2026, at The Marquee (TRAF). Limited spots available. Register Now! What better than the holiday season to enjoy of spectacular performances! 🎤\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "description": "REGISTER NOW | FREE EVENT | All Ages | Sheridan Students, Staff, Faculty & Guest | Registration deadline is Friday, December 4th, 2026.\nCelebrate the holidays with the SSU 🎄\n’Tis the season to spread some joy and celebrate the holidays! Join us for a morning filled with delicious brunch, festive treats, holiday fun, and who knows, maybe a surprise guest or two 👀 🎅 Get into the holiday spirit, share some festive cheer, and make magical memories with us! ❣️🎄\nDecember 12th\nOur 12th annual holiday party is all about spreading happiness and making little ones smile! If you have little Santa helpers ages 0–10, be sure to register and fill out the form by December 4th so they can receive a special holiday gift from Santa himself! 🎁\nHere’s What You Should Know About SSU Presents: 12th Annual Family Holiday Party\nThis event will take place on Tuesday, December 12th, in the C-Wing, first floor of the HMC Campus from 10:00 AM to 2:00 PM.\nOpen to Sheridan Students, Staff, Faculty & up to four guest.\nAll Sheridan students must bring their OneCard.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nWhat To Expect At the 12th Annual Family Holiday Party! The opportunity to take photos with Santa Claus. 📸 Caricature & face painting artists 🧑‍🎨 Christmas magic show 🪄 Live Carolers singing your favourite Holiday tunes 🎶. Arts and Crafts for All Ages. 🎨 Full-catered meal from the North Pole Kitchen ️🎅 Surprise Gifts.\nWhat To Expect At the 12th Annual Family Holiday Party!\nThe opportunity to take photos with Santa Claus. 📸\nCaricature & face painting artists 🧑‍🎨\nChristmas magic show 🪄\nLive Carolers singing your favourite Holiday tunes 🎶.\nArts and Crafts for All Ages. 🎨\nFull-catered meal from the North Pole Kitchen ️🎅\nSurprise Gifts.\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nAs winter settles softly over campus, the SSU invites you into our first-ever Winter Market, a festive gathering across all campuses. Sip steaming drinks from SSU Hungry Café, hunt for good produce at the Farmers Market, build gingerbread houses and craft by hand, and try your luck in a raffle full of prizes worth wishing on.\nDesi Jam is back at The Den on December 3rd, from 9 P.M. onwards! 🎶 Dance to Bollywood, Punjabi, and Urban Desi hits with free food and drinks. Grab your tickets now.\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
       "month": "Dec",
       "day": "12",
       "time": "10:00 AM",
@@ -1205,7 +1103,7 @@
       "organizations": [
         "Sheridan Music Club (Trafalgar)"
       ],
-      "rsvp_total": 3,
+      "rsvp_total": 7,
       "is_online": false,
       "month": "Dec",
       "day": "14",

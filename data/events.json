@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T08:53:58+00:00",
-  "generated_at": "2026-12-02T08:53:58+00:00",
+  "last_updated": "2026-12-03T13:17:51+00:00",
+  "generated_at": "2026-12-03T13:17:51+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-02T08:53:58+00:00",
-      "last_success": "2026-12-02T08:53:58+00:00",
+      "last_attempt": "2026-12-03T13:17:51+00:00",
+      "last_success": "2026-12-03T13:17:51+00:00",
       "status": "ok",
       "error": null,
       "count": 3
@@ -15,17 +15,17 @@
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-02T08:53:58+00:00",
-      "last_success": "2026-12-02T08:53:58+00:00",
+      "last_attempt": "2026-12-03T13:17:51+00:00",
+      "last_success": "2026-12-03T13:17:51+00:00",
       "status": "ok",
       "error": null,
-      "count": 15
+      "count": 13
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-02T08:53:58+00:00",
-      "last_success": "2026-12-02T08:53:58+00:00",
+      "last_attempt": "2026-12-03T13:17:51+00:00",
+      "last_success": "2026-12-03T13:17:51+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,17 +33,17 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-02T08:53:58+00:00",
-      "last_success": "2026-12-02T08:53:58+00:00",
+      "last_attempt": "2026-12-03T13:17:51+00:00",
+      "last_success": "2026-12-03T13:17:51+00:00",
       "status": "ok",
       "error": null,
-      "count": 1
+      "count": 2
     },
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-02T08:53:58+00:00",
-      "last_success": "2026-12-02T08:53:58+00:00",
+      "last_attempt": "2026-12-03T13:17:51+00:00",
+      "last_success": "2026-12-03T13:17:51+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,14 +51,14 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-02T08:53:58+00:00",
-      "last_success": "2026-12-02T08:53:58+00:00",
+      "last_attempt": "2026-12-03T13:17:51+00:00",
+      "last_success": "2026-12-03T13:17:51+00:00",
       "status": "ok",
       "error": null,
       "count": 5
     }
   },
-  "count": 31,
+  "count": 30,
   "events": [
     {
       "id": "sheridan-navigating-osap-winter",
@@ -112,158 +112,6 @@
       "time": "1:00 PM",
       "venue": "Online",
       "time_24h": "13:00"
-    },
-    {
-      "id": "radio-slr-volunteer-meeting-2026-12-02",
-      "source": "radio",
-      "source_name": "SheridanLife Radio",
-      "source_url": "https://www.sheridanliferadio.ca/events",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "SLR Volunteer Meeting",
-      "url": "https://www.sheridanliferadio.ca/events",
-      "image_url": null,
-      "list_date_box": {
-        "month": "Dec",
-        "day": "2"
-      },
-      "excerpt": "Hey Sheridan! Come and check us out at our weekly volunteer meeting! We're open to all, no experience or sign-up required! Pop in, meet the team, learn about podcasting and radio, or pitch a new…",
-      "last_occurrence_ends_at": "2026-12-02T18:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-02",
-          "date_text": "Wednesday, December 2, 2026",
-          "time_12h": "12:00 PM",
-          "time_24h": "12:00"
-        }
-      ],
-      "address": {
-        "venue": "Trafalgar Campus",
-        "lines": [
-          "Trafalgar Campus",
-          "1430 Trafalgar Rd, Ontario, ON L6H 2L1, Canada"
-        ],
-        "map_url": "http://maps.google.com?q=1430%20Trafalgar%20Rd%2C%20Ontario%2C%20ON%20L6H%202L1%2C%20Canada"
-      },
-      "categories": [],
-      "tags": [
-        "Trafalgar Campus"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SLR%20Volunteer%20Meeting&dates=20261202T170000Z/20261202T180000Z&location=Trafalgar%20Campus%2C%201430%20Trafalgar%20Rd%2C%20Ontario%2C%20ON%20L6H%202L1%2C%20Canada",
-      "ics_url": "https://calendar.google.com/calendar/ical/032e2f554e4e3c99b91c6313aa763070ca45ad8f6af9cbcc1178962fa428103e%40group.calendar.google.com/public/basic.ics",
-      "description": "Hey Sheridan! Come and check us out at our weekly volunteer meeting! We're open to all, no experience or sign-up required! Pop in, meet the team, learn about podcasting and radio, or pitch a new show! Find more details in our Discord: https://discord.gg/WCvEauc8TB",
-      "is_online": false,
-      "month": "Dec",
-      "day": "2",
-      "time": "12:00 PM",
-      "venue": "Trafalgar Campus",
-      "time_24h": "12:00"
-    },
-    {
-      "id": "clubs-339013",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "Sheridan Animal Health Society: \"Cookies for Cats\"",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/339013",
-      "image_url": "https://static.campuslabsengage.com/discovery/images/events/fundraising.jpg",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "2"
-      },
-      "excerpt": "\"Cookies for Cats\" The Sheridan Animal Health Society (SAHS) would like to host a one-day cookie booth event selling Sweet Lou's Cookies (Waterloo), with the proceeds going to Pet Patrol Waterloo, a…",
-      "last_occurrence_ends_at": "2026-12-02T21:30:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-02",
-          "date_text": "Wednesday, December 2, 2026",
-          "time_12h": "1:30 PM",
-          "time_24h": "13:30"
-        }
-      ],
-      "address": {
-        "venue": "Sheridan College - Davis Campus",
-        "lines": [
-          "Sheridan College - Davis Campus"
-        ],
-        "map_url": "http://maps.google.com?q=43.65599,-79.7372"
-      },
-      "categories": [
-        "Fundraiser",
-        "Fundraising"
-      ],
-      "tags": [
-        "Sheridan Animal Health Society"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Sheridan%20Animal%20Health%20Society%3A%20%22Cookies%20for%20Cats%22&dates=20261202T183000Z/20261202T213000Z&location=Sheridan%20College%20-%20Davis%20Campus",
-      "ics_url": null,
-      "description": "\"Cookies for Cats\"\nThe Sheridan Animal Health Society (SAHS) would like to host a one-day cookie booth event selling Sweet Lou's Cookies (Waterloo), with the proceeds going to Pet Patrol Waterloo, a volunteer-run cat rescue. The booth would run on December 2nd, 2026 at the Davis campus. This is SAHS's first fundraising event and a chance to put the club in front of students while supporting animal welfare.",
-      "engage_id": "339013",
-      "organizations": [
-        "Sheridan Animal Health Society"
-      ],
-      "rsvp_total": 1,
-      "is_online": false,
-      "month": "Dec",
-      "day": "2",
-      "time": "1:30 PM",
-      "venue": "Sheridan College - Davis Campus",
-      "time_24h": "13:30"
-    },
-    {
-      "id": "clubs-338313",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "title": "Ying (aqua blue) Storyboard guest speaker talk!",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338313",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/55f28355-12af-4961-a14d-59a264d7f2129cc98f5d-611f-47b8-89ab-57c057b32c09.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "2"
-      },
-      "excerpt": "Ying is a professional storyboard artist with previous work in Sony Animation and Netflix. We will be hosting a virtual meeting over zoom for anyone interested in joining virtually the link will be…",
-      "last_occurrence_ends_at": "2026-12-03T02:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-02",
-          "date_text": "Wednesday, December 2, 2026",
-          "time_12h": "7:00 PM",
-          "time_24h": "19:00"
-        }
-      ],
-      "address": {
-        "venue": "Trafalgar Campus J102",
-        "lines": [
-          "Trafalgar Campus J102"
-        ],
-        "map_url": "http://maps.google.com?q=Trafalgar%20Campus%20J102"
-      },
-      "categories": [
-        "Academic/Educational",
-        "Thoughtful Learning"
-      ],
-      "tags": [
-        "Diversity in Animation: WIA Sheridan (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Ying%20%28aqua%20blue%29%20Storyboard%20guest%20speaker%20talk%21&dates=20261203T000000Z/20261203T020000Z&location=Trafalgar%20Campus%20J102",
-      "ics_url": null,
-      "description": "Ying is a professional storyboard artist with previous work in Sony Animation and Netflix. We will be hosting a virtual meeting over zoom for anyone interested in joining virtually the link will be in our clubs discord server. We will also be projecting the talk in one of the Sheridan classrooms.",
-      "engage_id": "338313",
-      "organizations": [
-        "Diversity in Animation: WIA Sheridan (Trafalgar)"
-      ],
-      "rsvp_total": 15,
-      "is_online": false,
-      "month": "Dec",
-      "day": "2",
-      "time": "7:00 PM",
-      "venue": "Trafalgar Campus J102",
-      "time_24h": "19:00"
     },
     {
       "id": "ssu-winter-market-december-2026",
@@ -462,7 +310,7 @@
         "ZINE CLUB (Trafalgar)",
         "The Fashion & Sewing Club (Trafalgar)"
       ],
-      "rsvp_total": 6,
+      "rsvp_total": 11,
       "is_online": false,
       "month": "Dec",
       "day": "3",
@@ -903,6 +751,60 @@
       "time": null,
       "venue": "Macdonald Heaslip Hall",
       "time_24h": null
+    },
+    {
+      "id": "sheridan-navigating-student-awards",
+      "source": "sheridan",
+      "source_name": "Sheridan College",
+      "source_url": "https://www.sheridancollege.ca/events",
+      "start_date": "2026-12-09",
+      "end_date": "2027-02-03",
+      "title": "Navigating Student Awards: Your Guide to Applying for Financial Aid",
+      "url": "https://www.sheridancollege.ca/events/2026/12/navigating-student-awards",
+      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/background-images/about-sheridan_background-header.jpg?rev=e7845ab8e82248a4bd1b2fe31edc7a11&w=1024&hash=58200A6C09B66AD009B8E70F5E314A6F",
+      "list_date_box": {
+        "month": "Dec",
+        "day": "9"
+      },
+      "excerpt": "Are you a student at Sheridan looking to navigate the ins and outs of Sheridan's online awards system? Join us for an informative webinar designed to expertly guide you through every step of…",
+      "last_occurrence_ends_at": "2027-02-03T17:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-09",
+          "date_text": "Wednesday, December 9, 2026",
+          "time_12h": "11:00 AM",
+          "time_24h": "11:00"
+        },
+        {
+          "date": "2027-02-03",
+          "date_text": "Wednesday, February 3, 2027",
+          "time_12h": "11:00 AM",
+          "time_24h": "11:00"
+        }
+      ],
+      "address": {
+        "venue": "Online",
+        "lines": [
+          "Online"
+        ],
+        "map_url": null
+      },
+      "categories": [
+        "Admissions",
+        "Online"
+      ],
+      "tags": [
+        "Online"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Navigating%20Student%20Awards%3A%20Your%20Guide%20to%20Applying%20for%20Financial%20Aid&dates=20261209T160000Z/20270203T170000Z&location=Online",
+      "ics_url": null,
+      "description": "Are you a student at Sheridan looking to navigate the ins and outs of Sheridan's online awards system? Join us for an informative webinar designed to expertly guide you through every step of submitting your budget, completing a General Award Application and applying to Sheridan awards. Learn how to navigate the application process with confidence, ensuring you maximize your chances of securing the funding you need for your education.\nJoin us and take the first step towards securing the financial support you need to pursue your educational goals!\nWebinar schedule\nDec. 9, 2026\n11 a.m. - 12 p.m.\nDec. 16, 2026\nJan. 5, 2027\n2 p.m. - 3 p.m.\nJan. 13, 2027\nJan. 20, 2027\nJan. 27, 2027\nFeb. 3, 2027",
+      "is_online": true,
+      "month": "Dec",
+      "day": "9",
+      "time": "11:00 AM",
+      "venue": "Online",
+      "time_24h": "11:00"
     },
     {
       "id": "radio-slr-volunteer-meeting-2026-12-09",
@@ -1472,6 +1374,52 @@
       "is_online": false,
       "month": "Dec",
       "day": "23",
+      "time": "12:00 PM",
+      "venue": "Trafalgar Campus",
+      "time_24h": "12:00"
+    },
+    {
+      "id": "radio-slr-volunteer-meeting-2026-12-30",
+      "source": "radio",
+      "source_name": "SheridanLife Radio",
+      "source_url": "https://www.sheridanliferadio.ca/events",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "title": "SLR Volunteer Meeting",
+      "url": "https://www.sheridanliferadio.ca/events",
+      "image_url": null,
+      "list_date_box": {
+        "month": "Dec",
+        "day": "30"
+      },
+      "excerpt": "Hey Sheridan! Come and check us out at our weekly volunteer meeting! We're open to all, no experience or sign-up required! Pop in, meet the team, learn about podcasting and radio, or pitch a new…",
+      "last_occurrence_ends_at": "2026-12-30T18:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2026-12-30",
+          "date_text": "Wednesday, December 30, 2026",
+          "time_12h": "12:00 PM",
+          "time_24h": "12:00"
+        }
+      ],
+      "address": {
+        "venue": "Trafalgar Campus",
+        "lines": [
+          "Trafalgar Campus",
+          "1430 Trafalgar Rd, Ontario, ON L6H 2L1, Canada"
+        ],
+        "map_url": "http://maps.google.com?q=1430%20Trafalgar%20Rd%2C%20Ontario%2C%20ON%20L6H%202L1%2C%20Canada"
+      },
+      "categories": [],
+      "tags": [
+        "Trafalgar Campus"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SLR%20Volunteer%20Meeting&dates=20261230T170000Z/20261230T180000Z&location=Trafalgar%20Campus%2C%201430%20Trafalgar%20Rd%2C%20Ontario%2C%20ON%20L6H%202L1%2C%20Canada",
+      "ics_url": "https://calendar.google.com/calendar/ical/032e2f554e4e3c99b91c6313aa763070ca45ad8f6af9cbcc1178962fa428103e%40group.calendar.google.com/public/basic.ics",
+      "description": "Hey Sheridan! Come and check us out at our weekly volunteer meeting! We're open to all, no experience or sign-up required! Pop in, meet the team, learn about podcasting and radio, or pitch a new show! Find more details in our Discord: https://discord.gg/WCvEauc8TB",
+      "is_online": false,
+      "month": "Dec",
+      "day": "30",
       "time": "12:00 PM",
       "venue": "Trafalgar Campus",
       "time_24h": "12:00"

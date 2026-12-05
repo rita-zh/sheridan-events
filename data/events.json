@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T19:41:50+00:00",
-  "generated_at": "2026-12-04T19:41:50+00:00",
+  "last_updated": "2026-12-05T19:12:33+00:00",
+  "generated_at": "2026-12-05T19:12:33+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-04T19:41:50+00:00",
-      "last_success": "2026-12-04T19:41:50+00:00",
+      "last_attempt": "2026-12-05T19:12:33+00:00",
+      "last_success": "2026-12-05T19:12:33+00:00",
       "status": "ok",
       "error": null,
       "count": 1
@@ -15,17 +15,17 @@
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-04T19:41:50+00:00",
-      "last_success": "2026-12-04T19:41:50+00:00",
+      "last_attempt": "2026-12-05T19:12:33+00:00",
+      "last_success": "2026-12-05T19:12:33+00:00",
       "status": "ok",
       "error": null,
-      "count": 10
+      "count": 7
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-04T19:41:50+00:00",
-      "last_success": "2026-12-04T19:41:50+00:00",
+      "last_attempt": "2026-12-05T19:12:33+00:00",
+      "last_success": "2026-12-05T19:12:33+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,17 +33,17 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-04T19:41:50+00:00",
-      "last_success": "2026-12-04T19:41:50+00:00",
+      "last_attempt": "2026-12-05T19:12:33+00:00",
+      "last_success": "2026-12-05T19:12:33+00:00",
       "status": "ok",
       "error": null,
-      "count": 2
+      "count": 3
     },
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-04T19:41:50+00:00",
-      "last_success": "2026-12-04T19:41:50+00:00",
+      "last_attempt": "2026-12-05T19:12:33+00:00",
+      "last_success": "2026-12-05T19:12:33+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,14 +51,14 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-04T19:41:50+00:00",
-      "last_success": "2026-12-04T19:41:50+00:00",
+      "last_attempt": "2026-12-05T19:12:33+00:00",
+      "last_success": "2026-12-05T19:12:33+00:00",
       "status": "ok",
       "error": null,
       "count": 4
     }
   },
-  "count": 24,
+  "count": 22,
   "events": [
     {
       "id": "sheridan-navigating-osap-winter",
@@ -112,170 +112,6 @@
       "time": "1:00 PM",
       "venue": "Online",
       "time_24h": "13:00"
-    },
-    {
-      "id": "clubs-338131",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "ADHD end of term gathering",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338131",
-      "image_url": "https://static.campuslabsengage.com/discovery/images/events/social.jpg",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "4"
-      },
-      "excerpt": "Pizza party for before fall term is over and winter break starts",
-      "last_occurrence_ends_at": "2026-12-04T20:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-04",
-          "date_text": "Friday, December 4, 2026",
-          "time_12h": "12:00 PM",
-          "time_24h": "12:00"
-        }
-      ],
-      "address": {
-        "venue": "Trafalgar",
-        "lines": [
-          "Trafalgar"
-        ],
-        "map_url": "http://maps.google.com?q=Trafalgar"
-      },
-      "categories": [
-        "Social"
-      ],
-      "tags": [
-        "Free Food",
-        "ADHD Club Sheridan (All-Campus)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=ADHD%20end%20of%20term%20gathering&dates=20261204T170000Z/20261204T200000Z&location=Trafalgar",
-      "ics_url": null,
-      "description": "Pizza party for before fall term is over and winter break starts",
-      "engage_id": "338131",
-      "organizations": [
-        "ADHD Club Sheridan (All-Campus)"
-      ],
-      "rsvp_total": 16,
-      "is_online": false,
-      "month": "Dec",
-      "day": "4",
-      "time": "12:00 PM",
-      "venue": "Trafalgar",
-      "time_24h": "12:00"
-    },
-    {
-      "id": "clubs-338130",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "Blender Workshop: Make Your Own Low-poly Pokémon",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338130",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/a64c1a54-2a48-4bae-92a3-6b28afb34c3c10b8aa3b-59e0-421c-8d40-feb2c3cd749c.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "4"
-      },
-      "excerpt": "Learn the basics of the 3D modelling platform Blender by creating your own low-poly Pokémon! Choose your starter Pokémon to navigate the Blender interface, create basic geometry, and learn to use…",
-      "last_occurrence_ends_at": "2026-12-04T23:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-04",
-          "date_text": "Friday, December 4, 2026",
-          "time_12h": "4:00 PM",
-          "time_24h": "16:00"
-        }
-      ],
-      "address": {
-        "venue": "Trafalgar Campus",
-        "lines": [
-          "Trafalgar Campus"
-        ],
-        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
-      },
-      "categories": [
-        "Academic/Educational",
-        "Workshop",
-        "Arts"
-      ],
-      "tags": [
-        "Creative Technologies Club (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Blender%20Workshop%3A%20Make%20Your%20Own%20Low-poly%20Pok%C3%A9mon&dates=20261204T210000Z/20261204T230000Z&location=Trafalgar%20Campus",
-      "ics_url": null,
-      "description": "Learn the basics of the 3D modelling platform Blender by creating your own low-poly Pokémon!\nChoose your starter Pokémon to navigate the Blender interface, create basic geometry, and learn to use grease pencil during this beginner workshop.\nNote: • No experience needed • Bring your own device with Blender installed (it's free!) • A drawing tablet or mouse is recommended but not mandatory",
-      "engage_id": "338130",
-      "organizations": [
-        "Creative Technologies Club (Trafalgar)"
-      ],
-      "rsvp_total": 13,
-      "is_online": false,
-      "month": "Dec",
-      "day": "4",
-      "time": "4:00 PM",
-      "venue": "Trafalgar Campus",
-      "time_24h": "16:00"
-    },
-    {
-      "id": "clubs-338877",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "title": "Mindfully Yours!",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338877",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/4f147e6d-fb62-4eb8-854f-a8a907dc1261148c8382-8351-4fe7-b425-8ec68c1e03e8.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "4"
-      },
-      "excerpt": "Mindfully Yours 🌿 Fri, Dec 4 | 5 - 9 PM | Marquee Loft, Trafalgar Campus End the semester with a cozy night of mindful making, all free: • A journal to keep, with guided journaling • Build your own…",
-      "last_occurrence_ends_at": "2026-12-05T02:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-04",
-          "date_text": "Friday, December 4, 2026",
-          "time_12h": "5:00 PM",
-          "time_24h": "17:00"
-        }
-      ],
-      "address": {
-        "venue": "Marquee Loft",
-        "lines": [
-          "Marquee Loft"
-        ],
-        "map_url": "http://maps.google.com?q=Marquee%20Loft"
-      },
-      "categories": [
-        "Social",
-        "Workshop"
-      ],
-      "tags": [
-        "Free Food",
-        "Free Stuff",
-        "Women in Business and Technology (TRC)",
-        "Maker Lounge (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Mindfully%20Yours%21&dates=20261204T220000Z/20261205T020000Z&location=Marquee%20Loft",
-      "ics_url": null,
-      "description": "Mindfully Yours 🌿 Fri, Dec 4 | 5 - 9 PM | Marquee Loft, Trafalgar Campus\nEnd the semester with a cozy night of mindful making, all free: • A journal to keep, with guided journaling • Build your own pipe cleaner tree • Hot chocolate bar • So many fun snacks!\nDrop in any time, no sign-up needed. Bring a friend!\nWomen in Business and Technology x Maker Lounge",
-      "engage_id": "338877",
-      "organizations": [
-        "Women in Business and Technology (TRC)",
-        "Maker Lounge (Trafalgar)"
-      ],
-      "rsvp_total": 1,
-      "is_online": false,
-      "month": "Dec",
-      "day": "4",
-      "time": "5:00 PM",
-      "venue": "Marquee Loft",
-      "time_24h": "17:00"
     },
     {
       "id": "theatre-company",
@@ -700,7 +536,7 @@
       "organizations": [
         "Sheridan Music Club (Trafalgar)"
       ],
-      "rsvp_total": 8,
+      "rsvp_total": 10,
       "is_online": false,
       "month": "Dec",
       "day": "14",
@@ -1350,6 +1186,57 @@
       "time": null,
       "venue": "Macdonald Heaslip Hall",
       "time_24h": null
+    },
+    {
+      "id": "sheridan-theatre-camp",
+      "source": "sheridan",
+      "source_name": "Sheridan College",
+      "source_url": "https://www.sheridancollege.ca/events",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-23",
+      "title": "Theatre Camp at Sheridan",
+      "url": "https://www.sheridancollege.ca/events/2027/07/theatre-camp",
+      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&hash=2E36293027CEC0D16631E7B34900A228",
+      "list_date_box": {
+        "month": "Jul",
+        "day": "5"
+      },
+      "excerpt": "Calling all parents and guardians – Sheridan's theatre camps are back! Do you, or someone you know, have kids looking for fun and exciting camps this summer? They can be part of Sheridan’s summer…",
+      "last_occurrence_ends_at": "2027-07-23T20:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-07-05",
+          "date_text": "Monday, July 5, 2027",
+          "time_12h": "9:00 AM",
+          "time_24h": "09:00"
+        },
+        {
+          "date": "2027-07-23",
+          "date_text": "Friday, July 23, 2027",
+          "time_12h": "9:00 AM",
+          "time_24h": "09:00"
+        }
+      ],
+      "address": {
+        "venue": "Trafalgar Campus",
+        "lines": [
+          "Trafalgar Campus"
+        ],
+        "map_url": "http://maps.google.com?q=Trafalgar%20Campus"
+      },
+      "categories": [],
+      "tags": [
+        "Trafalgar Campus"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Theatre%20Camp%20at%20Sheridan&dates=20270705T130000Z/20270723T200000Z&location=Trafalgar%20Campus",
+      "ics_url": null,
+      "description": "Calling all parents and guardians – Sheridan's theatre camps are back!\nDo you, or someone you know, have kids looking for fun and exciting camps this summer? They can be part of Sheridan’s summer youth theatre camps, led by our Music Theatre Performance students and faculty.\nOur camps were also profiled in InsideHalton.com ’s Life Section: Sheridan's theatre camps led by tomorrow's top performers\nRegistration will start the first week of February!\nChoose your week:\nTimes: 9 a.m.–4 p.m., Monday–Friday Location: Sheridan’s Trafalgar Campus (Oakville), H-Wing Dance Studios Registration Fee: $365 per week (extended care available for an additional fee)\nWe’re excited to make theatre magic this summer!\nFeedback from previous year's parents\n“My daughter got to experience a week of singing, dancing, creativity and learning with new friends in a welcoming and safe environment. Before the week was over, she was already insisting I sign her up again next year!”\n“This has been my son's favourite camp that he has ever attended. The counsellors were fantastic (kind, knowledgeable and enthusiastic) and I could see that the kids were having fun learning the skills of dancing, acting and singing. I would definitely recommend this camp for any kids interested in musical theatre.”\n“My two children thoroughly enjoyed this camp, from the first day! At pick up on the first day, my oldest screamed in excitement, ‘I LOVE THIS CAMP! It's the best camp ever!’ She then asked to attend two weeks next year.”\nContact us\nFor questions about what’s taught, who we are, or whatever’s on your mind, please contact us at theatrecamp@sheridancollege.ca",
+      "is_online": false,
+      "month": "Jul",
+      "day": "5",
+      "time": "9:00 AM",
+      "venue": "Trafalgar Campus",
+      "time_24h": "09:00"
     }
   ]
 }

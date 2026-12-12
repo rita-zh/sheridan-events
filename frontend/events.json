@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T04:20:39+00:00",
-  "generated_at": "2026-12-11T04:20:39+00:00",
+  "last_updated": "2026-12-12T04:07:11+00:00",
+  "generated_at": "2026-12-12T04:07:11+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-11T04:20:39+00:00",
-      "last_success": "2026-12-11T04:20:39+00:00",
+      "last_attempt": "2026-12-12T04:07:11+00:00",
+      "last_success": "2026-12-12T04:07:11+00:00",
       "status": "ok",
       "error": null,
-      "count": 1
+      "count": 2
     },
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-11T04:20:39+00:00",
-      "last_success": "2026-12-11T04:20:39+00:00",
+      "last_attempt": "2026-12-12T04:07:11+00:00",
+      "last_success": "2026-12-12T04:07:11+00:00",
       "status": "ok",
       "error": null,
-      "count": 9
+      "count": 8
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-11T04:20:39+00:00",
-      "last_success": "2026-12-11T04:20:39+00:00",
+      "last_attempt": "2026-12-12T04:07:11+00:00",
+      "last_success": "2026-12-12T04:07:11+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,8 +33,8 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-11T04:20:39+00:00",
-      "last_success": "2026-12-11T04:20:39+00:00",
+      "last_attempt": "2026-12-12T04:07:11+00:00",
+      "last_success": "2026-12-12T04:07:11+00:00",
       "status": "ok",
       "error": null,
       "count": 3
@@ -42,8 +42,8 @@
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-11T04:20:39+00:00",
-      "last_success": "2026-12-11T04:20:39+00:00",
+      "last_attempt": "2026-12-12T04:07:11+00:00",
+      "last_success": "2026-12-12T04:07:11+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,8 +51,8 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-11T04:20:39+00:00",
-      "last_success": "2026-12-11T04:20:39+00:00",
+      "last_attempt": "2026-12-12T04:07:11+00:00",
+      "last_success": "2026-12-12T04:07:11+00:00",
       "status": "ok",
       "error": null,
       "count": 4
@@ -161,7 +161,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Company&dates=20261205T050000Z/20261219T045900Z&location=Studio%20Theatre%2C%20Trafalgar%20Campus%2C%201430%20Trafalgar%20Road%2C%20Oakville%2C%20ON",
       "ics_url": null,
-      "description": "What does it mean to be alive?\nDecades after its debut, the iconic Sondheim classic, Company, remains as funny, relevant and thought-provoking as ever. Winning four Tony Awards, including Best Musical, this brilliantly written score has inspired audiences around the world through its authentic portrayal of the human experience. With a fresh and biting comedic edge, Theatre Sheridan's Company offers an honest and hilarious look at modern relationships, exploring marriage, friendship and everything in between.\nCompany will be playing in the Studio Theatre from December 5–18, 2026.\nCompany is presented through special arrangement through Music Theatre International (MT). All authorized performance materials are also supplied by MTI. www.mtishows.com\nMusic and lyrics by Stephen Sondheim Book by George Furth Originally produced and directed on Broadway by Harold Prince Orchestrations by Jonathan Tunick\nDirector: Kate Hennig Music Director: Athena So Set Designer: Shannon Lea Doyle Costume Designer: Brooke Logie",
+      "description": "What does it mean to be alive?\nDecades after its debut, the iconic Sondheim classic, Company, remains as funny, relevant and thought-provoking as ever. Winning four Tony Awards, including Best Musical, this brilliantly written score has inspired audiences around the world through its authentic portrayal of the human experience. With a fresh and biting comedic edge, Theatre Sheridan's Company offers an honest and hilarious look at modern relationships, exploring marriage, friendship and everything in between.\nCompany will be playing in the Studio Theatre from December 5–18, 2026.\nCompany is presented through special arrangement through Music Theatre International (MT). All authorized performance materials are also supplied by MTI. www.mtishows.com\nMusic and lyrics by Stephen Sondheim Book by George Furth Originally produced and directed on Broadway by Harold Prince Orchestrations by Jonathan Tunick\nDirector: Kate Hennig Music Director: Athena So Movement Director: Allison Plamondon Vocal/Dialect Coach: Kate Webster Set Designer: Shannon Lea Doyle Costume Designer: Brooke Logie Sound Designer: Spencer Seiling",
       "price": "$18–$33 + fees",
       "tickets_url": "https://secure1.tixhub.com/sheridan/online/b_otix.asp?cboPerformances=474&cboEvent=120&bmultiple=1&width=1443",
       "is_online": false,
@@ -219,7 +219,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Addams%20Family&dates=20261209T050000Z/20261219T045900Z&location=Macdonald%20Heaslip%20Hall%2C%20Trafalgar%20Campus%2C%201430%20Trafalgar%20Road%2C%20Oakville%2C%20ON",
       "ics_url": null,
-      "description": "Normal is overrated.\nSnap your fingers and join your favourite (but frightening) family! In one fateful, hilarious, and deceptively normal night, relationships are tested and truths are fully disclosed. Prepare yourself to be pulled in a new direction with Theatre Sheridan's The Addams Family. In the kooky world of the living, dead and somewhere in between, explore a story of secrets, individuality and the chaos of what it means to be \"normal.\" A hauntingly hilarious time of family and love where the Addams' confront their worst nightmare: change! Bring the whole bloodline and celebrate what it is to be an Addams!\nThe Addams Family will be playing in Macdonald Heaslip Hall from December 9–18, 2026.\nThe Addams Family is presented through special arrangement with and all authorized performances materials are supplied by Theatrical Rights Worldwide 1180 Avenue of the Americas, Suite 640, New York, NY 10036. www.theatricalrights.com\nBook by Marshall Brickman and Rick Elice Music and Lyrics by Andrew Lippa Orchestrations by Larry Hochman Based on characters created by Charles Addams\nDirector: Thomas Alderson Choreographer: Krista Leis Music Director: Doug Price Set Designer: Jung-Hye Kim Costume Designer: Barbara Rowe Lighting Designer: Émilie Trimbee Sound Designer: Sam Ferguson",
+      "description": "Normal is overrated.\nSnap your fingers and join your favourite (but frightening) family! In one fateful, hilarious, and deceptively normal night, relationships are tested and truths are fully disclosed. Prepare yourself to be pulled in a new direction with Theatre Sheridan's The Addams Family. In the kooky world of the living, dead and somewhere in between, explore a story of secrets, individuality and the chaos of what it means to be \"normal.\" A hauntingly hilarious time of family and love where the Addams' confront their worst nightmare: change! Bring the whole bloodline and celebrate what it is to be an Addams!\nThe Addams Family will be playing in Macdonald Heaslip Hall from December 9–18, 2026.\nThe Addams Family is presented through special arrangement with and all authorized performances materials are supplied by Theatrical Rights Worldwide 1180 Avenue of the Americas, Suite 640, New York, NY 10036. www.theatricalrights.com\nBook by Marshall Brickman and Rick Elice Music and Lyrics by Andrew Lippa Orchestrations by Larry Hochman Based on characters created by Charles Addams\nDirector: Thomas Alderson Choreographer: Krista Leis Music Director: Doug Price Set Designer: Jung-Hye Kim Costume Designer: Barbara Rowe Lighting Designer: Émilie Trimbee Sound Designer: Sam Ferguson Fight/Intimacy Director: Siobhan Richardson Vocal/Dialect Coach: Kate Webster",
       "price": "$18–$33 + fees",
       "tickets_url": "https://secure1.tixhub.com/sheridan/online/b_otix?cboPerformances=448&cboEvent=119&bmultiple=1&width=1443",
       "is_online": false,
@@ -284,58 +284,6 @@
       "time_24h": "11:00"
     },
     {
-      "id": "clubs-339592",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-11",
-      "title": "CWC Christmas Season Sharing",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/339592",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/a7fffd64-2387-4155-b1ee-25ee2d1cb1954006b9c8-df64-4124-8915-5b3a26414700.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "9"
-      },
-      "excerpt": "We will have students come and share some of their interests in different Christmas media. From how tall actually is the Grinch in the different films, to how many times someone should have passed in…",
-      "last_occurrence_ends_at": "2026-12-11T22:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-09",
-          "date_text": "Wednesday, December 9, 2026",
-          "time_12h": "3:00 PM",
-          "time_24h": "15:00"
-        }
-      ],
-      "address": {
-        "venue": "Club Room",
-        "lines": [
-          "Club Room"
-        ],
-        "map_url": "http://maps.google.com?q=43.59171,-79.64934"
-      },
-      "categories": [
-        "Social"
-      ],
-      "tags": [
-        "Sheridan's Creative Writing Corner (HMC)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=CWC%20Christmas%20Season%20Sharing&dates=20261209T200000Z/20261211T220000Z&location=Club%20Room",
-      "ics_url": null,
-      "description": "We will have students come and share some of their interests in different Christmas media. From how tall actually is the Grinch in the different films, to how many times someone should have passed in Home Alone. Maybe even have someone talk about the legendary Christmas special Die Hard.",
-      "engage_id": "339592",
-      "organizations": [
-        "Sheridan's Creative Writing Corner (HMC)"
-      ],
-      "rsvp_total": 1,
-      "is_online": false,
-      "month": "Dec",
-      "day": "9",
-      "time": "3:00 PM",
-      "venue": "Club Room",
-      "time_24h": "15:00"
-    },
-    {
       "id": "ssu-ssu-presents-12th-annual-family-holiday-party-2026",
       "source": "ssu",
       "source_name": "SSU",
@@ -378,7 +326,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%2012th%20Annual%20Family%20Holiday%20Party&dates=20261212T150000Z/20261212T190000Z&location=HMC%20C-Wing%2C%20first%20floor%2C%204180%20Duke%20of%20York%20Boulevard%2C%20Mississauga%2C%20ON%2C%20L5B%203W3",
       "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-12th-annual-family-holiday-party-2026?format=ical",
-      "description": "REGISTER NOW | FREE EVENT | All Ages | Sheridan Students, Staff, Faculty & Guest | Registration deadline is Friday, December 4th, 2026.\nCelebrate the holidays with the SSU 🎄\n’Tis the season to spread some joy and celebrate the holidays! Join us for a morning filled with delicious brunch, festive treats, holiday fun, and who knows, maybe a surprise guest or two 👀 🎅 Get into the holiday spirit, share some festive cheer, and make magical memories with us! ❣️🎄\nDecember 12th\nOur 12th annual holiday party is all about spreading happiness and making little ones smile! If you have little Santa helpers ages 0–10, be sure to register and fill out the form by December 4th so they can receive a special holiday gift from Santa himself! 🎁\nHere’s What You Should Know About SSU Presents: 12th Annual Family Holiday Party\nThis event will take place on Tuesday, December 12th, in the C-Wing, first floor of the HMC Campus from 10:00 AM to 2:00 PM.\nOpen to Sheridan Students, Staff, Faculty & up to four guest.\nAll Sheridan students must bring their OneCard.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nWhat To Expect At the 12th Annual Family Holiday Party! The opportunity to take photos with Santa Claus. 📸 Caricature & face painting artists 🧑‍🎨 Christmas magic show 🪄 Live Carolers singing your favourite Holiday tunes 🎶. Arts and Crafts for All Ages. 🎨 Full-catered meal from the North Pole Kitchen ️🎅 Surprise Gifts.\nWhat To Expect At the 12th Annual Family Holiday Party!\nThe opportunity to take photos with Santa Claus. 📸\nCaricature & face painting artists 🧑‍🎨\nChristmas magic show 🪄\nLive Carolers singing your favourite Holiday tunes 🎶.\nArts and Crafts for All Ages. 🎨\nFull-catered meal from the North Pole Kitchen ️🎅\nSurprise Gifts.\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "description": "REGISTER NOW | FREE EVENT | All Ages | Sheridan Students, Staff, Faculty & Guest | Registration deadline is Friday, December 4th, 2026.\nCelebrate the holidays with the SSU 🎄\n’Tis the season to spread some joy and celebrate the holidays! Join us for a morning filled with delicious brunch, festive treats, holiday fun, and who knows, maybe a surprise guest or two 👀 🎅 Get into the holiday spirit, share some festive cheer, and make magical memories with us! ❣️🎄\nDecember 12th\nOur 12th annual holiday party is all about spreading happiness and making little ones smile! If you have little Santa helpers ages 0–10, be sure to register and fill out the form by December 4th so they can receive a special holiday gift from Santa himself! 🎁\nHere’s What You Should Know About SSU Presents: 12th Annual Family Holiday Party\nThis event will take place on Tuesday, December 12th, in the C-Wing, first floor of the HMC Campus from 10:00 AM to 2:00 PM.\nOpen to Sheridan Students, Staff, Faculty & up to four guest.\nAll Sheridan students must bring their OneCard.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact kimberly.moreira@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nWhat To Expect At the 12th Annual Family Holiday Party! The opportunity to take photos with Santa Claus. 📸 Caricature & face painting artists 🧑‍🎨 Christmas magic show 🪄 Live Carolers singing your favourite Holiday tunes 🎶. Arts and Crafts for All Ages. 🎨 Full-catered meal from the North Pole Kitchen ️🎅 Surprise Gifts.\nWhat To Expect At the 12th Annual Family Holiday Party!\nThe opportunity to take photos with Santa Claus. 📸\nCaricature & face painting artists 🧑‍🎨\nChristmas magic show 🪄\nLive Carolers singing your favourite Holiday tunes 🎶.\nArts and Crafts for All Ages. 🎨\nFull-catered meal from the North Pole Kitchen ️🎅\nSurprise Gifts.\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
       "month": "Dec",
       "day": "12",
       "time": "10:00 AM",
@@ -745,7 +693,7 @@
       "organizations": [
         "Sheridan Filipino Student Association (Trafalgar)"
       ],
-      "rsvp_total": 4,
+      "rsvp_total": 5,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -799,7 +747,7 @@
       "organizations": [
         "Sheridan Robotics Club (Davis)"
       ],
-      "rsvp_total": 7,
+      "rsvp_total": 11,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -1172,6 +1120,52 @@
       "time_24h": null
     },
     {
+      "id": "ssu-ssu-presents-raptors-night-out-toronto-raptors-vs-portland-trail-blazers-off-campus-2027",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-03-05",
+      "end_date": "2027-03-05",
+      "title": "SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)",
+      "url": "https://www.thessu.ca/ssu-events/ssu-presents-raptors-night-out-toronto-raptors-vs-portland-trail-blazers-off-campus-2027",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1796931598232-OD4W50G2ZKYW6ZA30Y6V/Raptors_Night_Out_Square.ai.png?format=750w",
+      "list_date_box": {
+        "month": "Mar",
+        "day": "5"
+      },
+      "excerpt": "🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!",
+      "last_occurrence_ends_at": "2027-03-06T03:30:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-03-05",
+          "date_text": "Friday, March 5, 2027",
+          "time_12h": "5:30 PM",
+          "time_24h": "17:30"
+        }
+      ],
+      "address": {
+        "venue": "Scotiabank Arena",
+        "lines": [
+          "Scotiabank Arena",
+          "40 Bay Street",
+          "Toronto, ON, M5J 2X2"
+        ],
+        "map_url": "http://maps.google.com?q=43.6432548,-79.379289"
+      },
+      "categories": [
+        "Off-Campus"
+      ],
+      "tags": [],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Raptors%20Night%20Out%3A%20Toronto%20Raptors%20vs.%20Portland%20Trail%20Blazers%20%28off-campus%29&dates=20270305T223000Z/20270306T033000Z&location=Scotiabank%20Arena%2C%2040%20Bay%20Street%2C%20Toronto%2C%20ON%2C%20M5J%202X2",
+      "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-raptors-night-out-toronto-raptors-vs-portland-trail-blazers-off-campus-2027?format=ical",
+      "description": "GET YOUR TICKETS NOW | $50/ticket | All-Ages | Open to Sheridan Students + 2 Guests | Transportation included & Mandatory | All attendees must have their own ticket\nLet’s go Raptors! 🦖🏀\nSwap the textbooks for a night of fun and join the SSU for our 12th Annual Raptors Night Out! 🏀 Watch the Toronto Raptors take on the Portland Trail Blazers at Scotiabank Arena for an electrifying evening filled with dunks, high stakes, and nonstop excitement! 🔥\nMarch 5th, 2027\nWhether you're a lifelong Raptors fan or attending your first game, this is the perfect holiday gift 🎁 for the basketball fan in your life or a great opportunity to enjoy a night out with friends and take a break from the classroom. Tickets sell out fast, so don't miss out. Grab yours now! 🦖🏀\nHere’s What You Should Know About SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM Transportation will be provided from all campuses at the ‘Big S’. On-campus pick-up time: 5:30 PM. Event Wrap-Up Time (head back to campus): 10:30 PM. Taking the bus is mandatory for this event. Wristbands will be given before loading the bus. NO LARGE BAGS/BACKPACKS ALLOWED.\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM\nTransportation will be provided from all campuses at the ‘Big S’.\nOn-campus pick-up time: 5:30 PM.\nEvent Wrap-Up Time (head back to campus): 10:30 PM.\nTaking the bus is mandatory for this event. Wristbands will be given before loading the bus.\nNO LARGE BAGS/BACKPACKS ALLOWED.\nOpen to Sheridan Students and Staff + 2 Guests. All attendees must purchase a ticket.\nSheridan Students must show their One Cards to get onto the bus.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nBag Policy No large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE . Small purses/crossbody bags are allowed and will be searched by security. For more information on the venue policies, click HERE . The SSU is not responsible for helping you figure out what to do with your bags .\nBag Policy\nNo large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE .\nSmall purses/crossbody bags are allowed and will be searched by security.\nFor more information on the venue policies, click HERE .\nThe SSU is not responsible for helping you figure out what to do with your bags .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nReady to kick off the holiday season? 🎄 Bring your little Santa helpers to the HMC Campus for a festive morning filled with delicious treats, holiday fun, and a special visit from Santa Claus himself! 🎅 Don’t miss out on the holiday magic. Register now! ⭐️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Mar",
+      "day": "5",
+      "time": "5:30 PM",
+      "venue": "Scotiabank Arena",
+      "time_24h": "17:30"
+    },
+    {
       "id": "theatre-prom",
       "source": "theatre",
       "source_name": "Theatre Sheridan",
@@ -1219,7 +1213,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Prom&dates=20270327T040000Z/20270411T035900Z&location=Studio%20Theatre%2C%20Trafalgar%20Campus%2C%201430%20Trafalgar%20Road%2C%20Oakville%2C%20ON",
       "ics_url": null,
-      "description": "Big Broadway personalities. Bigger small-town drama.\nWith the support of four self-obsessed Broadway stars, a repressed teen lesbian fights for inclusivity after being excluded from her senior prom. From the writer of Theatre Sheridan's sold-out hit The Drowsy Chaperone, the campy and outrageous world of The Prom reminds us that everyone deserves their chance to shine. Heartfelt and hilarious, it's full of big personalities, bigger dance numbers and an unforgettable celebration of being unapologetically yourself. Come see the honest and inspiring story that proves standing up for who you are can change everything.\nThe Prom will be playing in the Studio Theatre from March 27–April 10, 2027.\nThe Prom is presented through special arrangement with and all authorized performance materials are supplied by Theatrical Rights Worldwide 1180 Avenue of the Americas, Suite 640, New York, NY 10036. www.theatricalrights.com\nBook and lyrics by Chad Beguelin Book by Bob Martin Music by Matthew Sklar Based on an original concept by Jack Viertel Original Broadway production directed and choreographed by Casey Nicholaw Originally produced on Broadway by Bill Damaschke, Dori Berinstein, Jack Lane\nDirector: Thom Allison Choreographer: Allison Plamondon Music Director: Aaron Eyre Set Designer: Shannon Lea Doyle",
+      "description": "Big Broadway personalities. Bigger small-town drama.\nWith the support of four self-obsessed Broadway stars, a repressed teen lesbian fights for inclusivity after being excluded from her senior prom. From the writer of Theatre Sheridan's sold-out hit The Drowsy Chaperone, the campy and outrageous world of The Prom reminds us that everyone deserves their chance to shine. Heartfelt and hilarious, it's full of big personalities, bigger dance numbers and an unforgettable celebration of being unapologetically yourself. Come see the honest and inspiring story that proves standing up for who you are can change everything.\nThe Prom will be playing in the Studio Theatre from March 27–April 10, 2027.\nThe Prom is presented through special arrangement with and all authorized performance materials are supplied by Theatrical Rights Worldwide 1180 Avenue of the Americas, Suite 640, New York, NY 10036. www.theatricalrights.com\nBook and lyrics by Chad Beguelin Book by Bob Martin Music by Matthew Sklar Based on an original concept by Jack Viertel Original Broadway production directed and choreographed by Casey Nicholaw Originally produced on Broadway by Bill Damaschke, Dori Berinstein, Jack Lane\nDirector: Thom Allison Choreographer: Allison Plamondon Music Director: Aaron Eyre Set Designer: Shannon Lea Doyle Lighting Designer: Linas Kairys Costume Designer: Jaida Lapsley",
       "price": "$18–$33 + fees",
       "tickets_url": "https://secure1.tixhub.com/sheridan/online/b_otix.asp?cboPerformances=489&cboEvent=122&bmultiple=1&width=1443",
       "is_online": false,
@@ -1277,7 +1271,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Shrek%20the%20Musical&dates=20270331T040000Z/20270411T035900Z&location=Macdonald%20Heaslip%20Hall%2C%20Trafalgar%20Campus%2C%201430%20Trafalgar%20Road%2C%20Oakville%2C%20ON",
       "ics_url": null,
-      "description": "Once Upon A Time just got a whole lot whackier…\nTap dancing rats, burp competitions and a princess stuck in a dragon-guarded tower! Bring the whole family for a swamp-load of fairytale fun with Shrek the Musical. Jam-packed with laughs, heart, adventure and surprises around every corner, Theatre Sheridan presents the larger-than-life musical that proves true beauty comes from within. In this kingdom, even the biggest misfits can find their happily ever after.\nShrek the Musical will be playing in Macdonald Heaslip Hall from March 31–April 10, 2027.\nShrek the Musical is presented through special arrangement through Music Theatre International (MTI). All authorized performance materials are also supplied by MTI. www.mtishows.com\nBook and lyrics by David Lindsay–Abaire Music by Jeanine Tesori Originally produced on Broadway by DreamWorks Theatricals and Neal Street Productions\nDirector/Choreographer: Julie Tomaino Music Director: Rachel O'Brien Set Designer: Jung-Hye Kim Costume Designer: Barbara Rowe Sound Designer: Tim Lindsay",
+      "description": "Once Upon A Time just got a whole lot whackier…\nTap dancing rats, burp competitions and a princess stuck in a dragon-guarded tower! Bring the whole family for a swamp-load of fairytale fun with Shrek the Musical. Jam-packed with laughs, heart, adventure and surprises around every corner, Theatre Sheridan presents the larger-than-life musical that proves true beauty comes from within. In this kingdom, even the biggest misfits can find their happily ever after.\nShrek the Musical will be playing in Macdonald Heaslip Hall from March 31–April 10, 2027.\nShrek the Musical is presented through special arrangement through Music Theatre International (MTI). All authorized performance materials are also supplied by MTI. www.mtishows.com\nBook and lyrics by David Lindsay–Abaire Music by Jeanine Tesori Originally produced on Broadway by DreamWorks Theatricals and Neal Street Productions\nDirector/Choreographer: Julie Tomaino Music Director: Athena So Set Designer: Jung-Hye Kim Costume Designer: Barbara Rowe Sound Designer: Tim Lindsay Lighting Designer: Nic Vincent",
       "price": "$18–$33 + fees",
       "tickets_url": "https://secure1.tixhub.com/sheridan/online/b_otix.asp?cboPerformances=461&cboEvent=121&bmultiple=1&width=1443",
       "is_online": false,
@@ -1296,7 +1290,7 @@
       "end_date": "2027-07-23",
       "title": "Theatre Camp at Sheridan",
       "url": "https://www.sheridancollege.ca/events/2027/07/theatre-camp",
-      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&extension=webp&hash=EBE8578ECD3F62C854D191272300D0F9",
+      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&hash=2E36293027CEC0D16631E7B34900A228",
       "list_date_box": {
         "month": "Jul",
         "day": "5"

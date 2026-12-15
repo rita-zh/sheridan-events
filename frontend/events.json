@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T02:26:50+00:00",
-  "generated_at": "2026-12-14T02:26:50+00:00",
+  "last_updated": "2026-12-15T08:33:19+00:00",
+  "generated_at": "2026-12-15T08:33:19+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-14T02:26:50+00:00",
-      "last_success": "2026-12-14T02:26:50+00:00",
+      "last_attempt": "2026-12-15T08:33:19+00:00",
+      "last_success": "2026-12-15T08:33:19+00:00",
       "status": "ok",
       "error": null,
-      "count": 1
+      "count": 2
     },
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-14T02:26:50+00:00",
-      "last_success": "2026-12-14T02:26:50+00:00",
+      "last_attempt": "2026-12-15T08:33:19+00:00",
+      "last_success": "2026-12-15T08:33:19+00:00",
       "status": "ok",
       "error": null,
-      "count": 8
+      "count": 7
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-14T02:26:50+00:00",
-      "last_success": "2026-12-14T02:26:50+00:00",
+      "last_attempt": "2026-12-15T08:33:19+00:00",
+      "last_success": "2026-12-15T08:33:19+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,8 +33,8 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-14T02:26:50+00:00",
-      "last_success": "2026-12-14T02:26:50+00:00",
+      "last_attempt": "2026-12-15T08:33:19+00:00",
+      "last_success": "2026-12-15T08:33:19+00:00",
       "status": "ok",
       "error": null,
       "count": 3
@@ -42,8 +42,8 @@
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-14T02:26:50+00:00",
-      "last_success": "2026-12-14T02:26:50+00:00",
+      "last_attempt": "2026-12-15T08:33:19+00:00",
+      "last_success": "2026-12-15T08:33:19+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,8 +51,8 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-14T02:26:50+00:00",
-      "last_success": "2026-12-14T02:26:50+00:00",
+      "last_attempt": "2026-12-15T08:33:19+00:00",
+      "last_success": "2026-12-15T08:33:19+00:00",
       "status": "ok",
       "error": null,
       "count": 4
@@ -284,61 +284,6 @@
       "time_24h": "11:00"
     },
     {
-      "id": "clubs-339012",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "title": "Open Mic and Trivia with the Music Club",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/339012",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/dbe49837-cff3-4ba4-ae52-d3103d59456454cf045f-681b-4484-9b1b-e4a49baf4888.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "14"
-      },
-      "excerpt": "Join the Playback Club for a night of music and holiday cheer! We'll be hosting a casual open mic for people to show off their skills (doesn't have to be music - any skill is welcome!) and do some…",
-      "last_occurrence_ends_at": "2026-12-15T01:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-14",
-          "date_text": "Monday, December 14, 2026",
-          "time_12h": "6:00 PM",
-          "time_24h": "18:00"
-        }
-      ],
-      "address": {
-        "venue": "Room G102",
-        "lines": [
-          "Room G102"
-        ],
-        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
-      },
-      "categories": [
-        "Performance",
-        "Social",
-        "Arts"
-      ],
-      "tags": [
-        "Free Food",
-        "Sheridan Music Club (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Open%20Mic%20and%20Trivia%20with%20the%20Music%20Club&dates=20261214T230000Z/20261215T010000Z&location=Room%20G102",
-      "ics_url": null,
-      "description": "Join the Playback Club for a night of music and holiday cheer! We'll be hosting a casual open mic for people to show off their skills (doesn't have to be music - any skill is welcome!) and do some musical trivia!",
-      "engage_id": "339012",
-      "organizations": [
-        "Sheridan Music Club (Trafalgar)"
-      ],
-      "rsvp_total": 17,
-      "is_online": false,
-      "month": "Dec",
-      "day": "14",
-      "time": "6:00 PM",
-      "venue": "Room G102",
-      "time_24h": "18:00"
-    },
-    {
       "id": "clubs-339497",
       "source": "clubs",
       "source_name": "Sheridan Clubs",
@@ -383,7 +328,7 @@
       "organizations": [
         "Sheridan Christian Fellowship (Trafalgar)"
       ],
-      "rsvp_total": 2,
+      "rsvp_total": 3,
       "is_online": false,
       "month": "Dec",
       "day": "15",
@@ -697,7 +642,7 @@
       "organizations": [
         "Sheridan Robotics Club (Davis)"
       ],
-      "rsvp_total": 11,
+      "rsvp_total": 12,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -900,6 +845,53 @@
       "time": "12:00 PM",
       "venue": "Trafalgar Campus",
       "time_24h": "12:00"
+    },
+    {
+      "id": "ssu-lunch-with-the-ssu-board-of-directors-all-campuses",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-01-14",
+      "end_date": "2027-03-11",
+      "title": "Lunch With The SSU Board of Directors (All Campuses)",
+      "url": "https://www.thessu.ca/ssu-events/lunch-with-the-ssu-board-of-directors-all-campuses",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1797269648135-CXWKCK0WVSSDHX9QBNO3/Lunch+with+Board+of+Director+-+Square.png?format=750w",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "14"
+      },
+      "excerpt": "Drop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️",
+      "last_occurrence_ends_at": "2027-03-11T18:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-14",
+          "date_text": "Thursday, January 14, 2027",
+          "time_12h": "11:00 AM",
+          "time_24h": "11:00"
+        }
+      ],
+      "address": {
+        "venue": "ALL CAMPUSES",
+        "lines": [
+          "ALL CAMPUSES"
+        ],
+        "map_url": "http://maps.google.com?q=43.4690663,-79.70004109999999"
+      },
+      "categories": [
+        "All campuses",
+        "FREE"
+      ],
+      "tags": [
+        "Governance"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Lunch%20With%20The%20SSU%20Board%20of%20Directors%20%28All%20Campuses%29&dates=20270114T160000Z/20270311T180000Z&location=ALL%20CAMPUSES",
+      "ics_url": "https://www.thessu.ca/ssu-events/lunch-with-the-ssu-board-of-directors-all-campuses?format=ical",
+      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students Only\nGrab Lunch, Meet The Board & Learn About Governance\nJoin your elected SSU Board of Directors for an informal lunchtime meet-and-greet! 🥪 Enjoy a complimentary lunch, connect with your student representatives, and ask anything you've been wondering about the Sheridan Student Union. 🤝\nJanuary 14th @ HMC February 3rd @ DAV March 11th @ TRAF\nNo registration, no presentation, and no agenda. Stop by between classes and stay for five minutes or the whole hour. Ask a question, share an idea, or simply say hello. Not sure what to ask? Try \"What does the SSU do for my campus?\" or \"How can I get involved with the SSU?”\nHere’s What You Should Know About Lunch With The SSU Board of Directors (All Campuses)\nThis free, drop-in event is happening across all campuses from 11:00 A.M. to 1:00 P.M. on the following days: Thursday, January 14, 2027 in the Clubs Space at HMC campus. Wednesday, February 3, 2027 in the Quiet Space at Davis campus. Thursday, March 11, 2027 in the Student Centre Atrium at Trafalgar campus.\nThis free, drop-in event is happening across all campuses from 11:00 A.M. to 1:00 P.M. on the following days:\nThursday, January 14, 2027 in the Clubs Space at HMC campus.\nWednesday, February 3, 2027 in the Quiet Space at Davis campus.\nThursday, March 11, 2027 in the Student Centre Atrium at Trafalgar campus.\nPlease note that food options will be available to accommodate a variety of dietary needs and restrictions.\nOpen to Sheridan Students Only\nThis is a drop-in event; no registration or tickets are required\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact ssui.cro@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact ssui.cro@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Jan",
+      "day": "14",
+      "time": "11:00 AM",
+      "venue": "ALL CAMPUSES",
+      "time_24h": "11:00"
     },
     {
       "id": "clubs-339370",
@@ -1108,7 +1100,7 @@
       "tags": [],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Raptors%20Night%20Out%3A%20Toronto%20Raptors%20vs.%20Portland%20Trail%20Blazers%20%28off-campus%29&dates=20270305T223000Z/20270306T033000Z&location=Scotiabank%20Arena%2C%2040%20Bay%20Street%2C%20Toronto%2C%20ON%2C%20M5J%202X2",
       "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-raptors-night-out-toronto-raptors-vs-portland-trail-blazers-off-campus-2027?format=ical",
-      "description": "GET YOUR TICKETS NOW | $50/ticket | All-Ages | Open to Sheridan Students + 2 Guests | Transportation included & Mandatory | All attendees must have their own ticket\nLet’s go Raptors! 🦖🏀\nSwap the textbooks for a night of fun and join the SSU for our 12th Annual Raptors Night Out! 🏀 Watch the Toronto Raptors take on the Portland Trail Blazers at Scotiabank Arena for an electrifying evening filled with dunks, high stakes, and nonstop excitement! 🔥\nMarch 5th, 2027\nWhether you're a lifelong Raptors fan or attending your first game, this is the perfect holiday gift 🎁 for the basketball fan in your life or a great opportunity to enjoy a night out with friends and take a break from the classroom. Tickets sell out fast, so don't miss out. Grab yours now! 🦖🏀\nHere’s What You Should Know About SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM Transportation will be provided from all campuses at the ‘Big S’. On-campus pick-up time: 5:30 PM. Event Wrap-Up Time (head back to campus): 10:30 PM. Taking the bus is mandatory for this event. Wristbands will be given before loading the bus. NO LARGE BAGS/BACKPACKS ALLOWED.\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM\nTransportation will be provided from all campuses at the ‘Big S’.\nOn-campus pick-up time: 5:30 PM.\nEvent Wrap-Up Time (head back to campus): 10:30 PM.\nTaking the bus is mandatory for this event. Wristbands will be given before loading the bus.\nNO LARGE BAGS/BACKPACKS ALLOWED.\nOpen to Sheridan Students and Staff + 2 Guests. All attendees must purchase a ticket.\nSheridan Students must show their One Cards to get onto the bus.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nBag Policy No large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE . Small purses/crossbody bags are allowed and will be searched by security. For more information on the venue policies, click HERE . The SSU is not responsible for helping you figure out what to do with your bags .\nBag Policy\nNo large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE .\nSmall purses/crossbody bags are allowed and will be searched by security.\nFor more information on the venue policies, click HERE .\nThe SSU is not responsible for helping you figure out what to do with your bags .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "description": "GET YOUR TICKETS NOW | $50/ticket | All-Ages | Open to Sheridan Students + 2 Guests | Transportation included & Mandatory | All attendees must have their own ticket\nLet’s go Raptors! 🦖🏀\nSwap the textbooks for a night of fun and join the SSU for our 12th Annual Raptors Night Out! 🏀 Watch the Toronto Raptors take on the Portland Trail Blazers at Scotiabank Arena for an electrifying evening filled with dunks, high stakes, and nonstop excitement! 🔥\nMarch 5th, 2027\nWhether you're a lifelong Raptors fan or attending your first game, this is the perfect holiday gift 🎁 for the basketball fan in your life or a great opportunity to enjoy a night out with friends and take a break from the classroom. Tickets sell out fast, so don't miss out. Grab yours now! 🦖🏀\nHere’s What You Should Know About SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM Transportation will be provided from all campuses at the ‘Big S’. On-campus pick-up time: 5:30 PM. Event Wrap-Up Time (head back to campus): 10:30 PM. Taking the bus is mandatory for this event. Wristbands will be given before loading the bus. NO LARGE BAGS/BACKPACKS ALLOWED.\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM\nTransportation will be provided from all campuses at the ‘Big S’.\nOn-campus pick-up time: 5:30 PM.\nEvent Wrap-Up Time (head back to campus): 10:30 PM.\nTaking the bus is mandatory for this event. Wristbands will be given before loading the bus.\nNO LARGE BAGS/BACKPACKS ALLOWED.\nOpen to Sheridan Students and Staff + 2 Guests. All attendees must purchase a ticket.\nSheridan Students must show their One Cards to get onto the bus.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nBag Policy No large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE . Small purses/crossbody bags are allowed and will be searched by security. For more information on the venue policies, click HERE . The SSU is not responsible for helping you figure out what to do with your bags .\nBag Policy\nNo large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE .\nSmall purses/crossbody bags are allowed and will be searched by security.\nFor more information on the venue policies, click HERE .\nThe SSU is not responsible for helping you figure out what to do with your bags .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
       "month": "Mar",
       "day": "5",
       "time": "5:30 PM",
@@ -1240,7 +1232,7 @@
       "end_date": "2027-07-23",
       "title": "Theatre Camp at Sheridan",
       "url": "https://www.sheridancollege.ca/events/2027/07/theatre-camp",
-      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&hash=2E36293027CEC0D16631E7B34900A228",
+      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&extension=webp&hash=EBE8578ECD3F62C854D191272300D0F9",
       "list_date_box": {
         "month": "Jul",
         "day": "5"

@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T05:00:04+00:00",
-  "generated_at": "2026-12-16T05:00:04+00:00",
+  "last_updated": "2026-12-16T20:14:54+00:00",
+  "generated_at": "2026-12-16T20:14:54+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-16T05:00:04+00:00",
-      "last_success": "2026-12-16T05:00:04+00:00",
+      "last_attempt": "2026-12-16T20:14:54+00:00",
+      "last_success": "2026-12-16T20:14:54+00:00",
       "status": "ok",
       "error": null,
-      "count": 2
+      "count": 7
     },
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-16T05:00:04+00:00",
-      "last_success": "2026-12-16T05:00:04+00:00",
+      "last_attempt": "2026-12-16T20:14:54+00:00",
+      "last_success": "2026-12-16T20:14:54+00:00",
       "status": "ok",
       "error": null,
       "count": 6
@@ -24,8 +24,8 @@
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-16T05:00:04+00:00",
-      "last_success": "2026-12-16T05:00:04+00:00",
+      "last_attempt": "2026-12-16T20:14:54+00:00",
+      "last_success": "2026-12-16T20:14:54+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,8 +33,8 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-16T05:00:04+00:00",
-      "last_success": "2026-12-16T05:00:04+00:00",
+      "last_attempt": "2026-12-16T20:14:54+00:00",
+      "last_success": "2026-12-16T20:14:54+00:00",
       "status": "ok",
       "error": null,
       "count": 3
@@ -42,8 +42,8 @@
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-16T05:00:04+00:00",
-      "last_success": "2026-12-16T05:00:04+00:00",
+      "last_attempt": "2026-12-16T20:14:54+00:00",
+      "last_success": "2026-12-16T20:14:54+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,14 +51,14 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-16T05:00:04+00:00",
-      "last_success": "2026-12-16T05:00:04+00:00",
+      "last_attempt": "2026-12-16T20:14:54+00:00",
+      "last_success": "2026-12-16T20:14:54+00:00",
       "status": "ok",
       "error": null,
       "count": 4
     }
   },
-  "count": 22,
+  "count": 27,
   "events": [
     {
       "id": "sheridan-navigating-osap-winter",
@@ -535,7 +535,7 @@
       "organizations": [
         "Sheridan Filipino Student Association (Trafalgar)"
       ],
-      "rsvp_total": 5,
+      "rsvp_total": 6,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -589,7 +589,7 @@
       "organizations": [
         "Sheridan Robotics Club (Davis)"
       ],
-      "rsvp_total": 12,
+      "rsvp_total": 13,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -794,6 +794,251 @@
       "time_24h": "12:00"
     },
     {
+      "id": "ssu-ssu-presents-winter-social-hmc-january-2027",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-06",
+      "title": "SSU Presents: Winter Social (HMC)",
+      "url": "https://www.thessu.ca/ssu-events/ssu-presents-winter-social-hmc-january-2027",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1797449020581-IGINMJYT1KVR0ZVVE744/Winter+Social+-+Square.png?format=750w",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "6"
+      },
+      "excerpt": "Bring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.",
+      "last_occurrence_ends_at": "2027-01-07T01:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-06",
+          "date_text": "Wednesday, January 6, 2027",
+          "time_12h": "12:00 PM",
+          "time_24h": "12:00"
+        }
+      ],
+      "address": {
+        "venue": "The Station, HMC Campus",
+        "lines": [
+          "The Station, HMC Campus",
+          "4180 Duke of York Boulevard",
+          "Mississauga, ON, L5B 3W3"
+        ],
+        "map_url": "http://maps.google.com?q=43.5910743,-79.64676209999999"
+      },
+      "categories": [
+        "FREE",
+        "HMC"
+      ],
+      "tags": [
+        "wellness month"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Winter%20Social%20%28HMC%29&dates=20270106T170000Z/20270107T010000Z&location=The%20Station%2C%20HMC%20Campus%2C%204180%20Duke%20of%20York%20Boulevard%2C%20Mississauga%2C%20ON%2C%20L5B%203W3",
+      "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-winter-social-hmc-january-2027?format=ical",
+      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students, Staff & Faculty\nBegin Your Winter Semester With High Energy 🥳\nNew to Sheridan or back for more? Start the term with us! For one day only, The Station at HMC will transform into a winter social with a live Vinyl DJ, FREE lunch, a chance to play the all-new GTA 6, and plenty of ways to meet your people and find your community.\nJanuary 6th\nMake your first hangout of the year more energy-packed and full of eventful activities with the SSU! Drop by the FREE drop-in event between classes, grab a mocktail, or just get a fun caricature and see who you meet. Every campus friendship starts somewhere, and let the SSU Winter Social be that place! 👀\nWho Are We Partnerning With?\nHere’s What You Should Know About SSU Presents: Winter Social (HMC)\nThis free, drop-in event is happening from 12:00 PM to 8:00 PM on Wednesday, January 6, 2027, at The Station on our HMC Campus.\nOpen to Sheridan Students, Staff, and Faculty members\nThis is a drop-in event; no registration or tickets are required\nThe SSU Presents: Winter Social event will begin at 12:00 P.M. and end at 8:00 P.M., with the following events happening: We will begin the day with some high-energy beats from Record Collective DJ from 12 P.M. to 4 P.M. 🎧 A quick lunch from Blessed Foods from 1 P.M. to 2 P.M. and mocktails from OzMixologist ‍🍹 ‍from 12 P.M. to 4 P.M. Drop by to see live ice sculpting 🧊 or get a few caricature sketches of yourself from 12 P.M. to 3 P.M. Enjoy the Indigenous Hoop dance performance by Ascension Harjo between 2 P.M. to 3 P.M. Drop by for a gaming session of GTA 6, FIFA, and other exciting games with We Got Game from 12 P.M. to 8 P.M.! 🎮\nThe SSU Presents: Winter Social event will begin at 12:00 P.M. and end at 8:00 P.M., with the following events happening:\nWe will begin the day with some high-energy beats from Record Collective DJ from 12 P.M. to 4 P.M. 🎧\nA quick lunch from Blessed Foods from 1 P.M. to 2 P.M. and mocktails from OzMixologist ‍🍹 ‍from 12 P.M. to 4 P.M.\nDrop by to see live ice sculpting 🧊 or get a few caricature sketches of yourself from 12 P.M. to 3 P.M.\nEnjoy the Indigenous Hoop dance performance by Ascension Harjo between 2 P.M. to 3 P.M.\nDrop by for a gaming session of GTA 6, FIFA, and other exciting games with We Got Game from 12 P.M. to 8 P.M.! 🎮\nPlease be respectful while using the gaming consoles, and let every student get an opportunity at the gaming booth.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Jan",
+      "day": "6",
+      "time": "12:00 PM",
+      "venue": "The Station, HMC Campus",
+      "time_24h": "12:00"
+    },
+    {
+      "id": "ssu-ssu-presents-winter-social-traf-january-2027",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "title": "SSU Presents: Winter Social (TRAF)",
+      "url": "https://www.thessu.ca/ssu-events/ssu-presents-winter-social-traf-january-2027",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1797449020581-IGINMJYT1KVR0ZVVE744/Winter+Social+-+Square.png?format=750w",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "7"
+      },
+      "excerpt": "Bring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.",
+      "last_occurrence_ends_at": "2027-01-08T01:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-07",
+          "date_text": "Thursday, January 7, 2027",
+          "time_12h": "12:00 PM",
+          "time_24h": "12:00"
+        }
+      ],
+      "address": {
+        "venue": "The Marquee, Trafalgar Campus",
+        "lines": [
+          "The Marquee, Trafalgar Campus",
+          "1430 Trafalgar Road",
+          "Ontario, ON, L6H 2L1"
+        ],
+        "map_url": "http://maps.google.com?q=43.4690664,-79.70004109999999"
+      },
+      "categories": [
+        "FREE",
+        "Trafalgar Campus"
+      ],
+      "tags": [
+        "wellness month"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Winter%20Social%20%28TRAF%29&dates=20270107T170000Z/20270108T010000Z&location=The%20Marquee%2C%20Trafalgar%20Campus%2C%201430%20Trafalgar%20Road%2C%20Ontario%2C%20ON%2C%20L6H%202L1",
+      "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-winter-social-traf-january-2027?format=ical",
+      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students, Staff & Faculty\nBegin Your Winter Semester With High Energy 🥳\nNew to Sheridan or back for more? Start the term with us! For one day only, The Marquee at Trafalgar campus will transform into a winter social with a live Vinyl DJ, FREE lunch, a chance to play the all-new GTA 6, and plenty of ways to meet your people and find your community.\nJanuary 7th\nMake your first hangout of the year more energy-packed and full of eventful activities with the SSU! Drop by the FREE drop-in event between classes, grab a mocktail, or just get a fun caricature and see who you meet. Every campus friendship starts somewhere, and let the SSU Winter Social be that place! 👀\nWho Are We Partnerning With?\nHere’s What You Should Know About SSU Presents: Winter Social (HMC)\nThis free, drop-in event is happening from 12:00 PM to 8:00 PM on Thursday, January 7, 2027, at The Marquee on our Trafalgar Campus.\nOpen to Sheridan Students, Staff, and Faculty members\nThis is a drop-in event; no registration or tickets are required\nThe SSU Presents: Winter Social event will begin at 12:00 P.M. and end at 8:00 P.M., with the following events happening: We will begin the day with some high-energy beats from Record Collective DJ from 12 P.M. to 4 P.M. 🎧 A quick lunch from Palgong Tea from 1 P.M. to 2 P.M. and mocktails from OzMixologist ‍🍹 ‍from 12 P.M. to 4 P.M. Drop by to see live ice sculpting 🧊 or get a few caricature sketches of yourself from 12 P.M. to 3 P.M. Enjoy the Indigenous Hoop dance performance by Ascension Harjo between 2 P.M. to 3 P.M. Drop by for a gaming session of GTA 6, FIFA, and other exciting games with We Got Game from 12 P.M. to 4 P.M.! 🎮 End the evening on an energetic note with the iconic Drag Queens - Anne Tique and UltraViolet and a little side of fun Bingo! RESERVE YOUR SPOT NOW!\nThe SSU Presents: Winter Social event will begin at 12:00 P.M. and end at 8:00 P.M., with the following events happening:\nWe will begin the day with some high-energy beats from Record Collective DJ from 12 P.M. to 4 P.M. 🎧\nA quick lunch from Palgong Tea from 1 P.M. to 2 P.M. and mocktails from OzMixologist ‍🍹 ‍from 12 P.M. to 4 P.M.\nDrop by to see live ice sculpting 🧊 or get a few caricature sketches of yourself from 12 P.M. to 3 P.M.\nEnjoy the Indigenous Hoop dance performance by Ascension Harjo between 2 P.M. to 3 P.M.\nDrop by for a gaming session of GTA 6, FIFA, and other exciting games with We Got Game from 12 P.M. to 4 P.M.! 🎮\nEnd the evening on an energetic note with the iconic Drag Queens - Anne Tique and UltraViolet and a little side of fun Bingo! RESERVE YOUR SPOT NOW!\nPlease be respectful while using the gaming consoles, and let every student get an opportunity at the gaming booth.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Jan",
+      "day": "7",
+      "time": "12:00 PM",
+      "venue": "The Marquee, Trafalgar Campus",
+      "time_24h": "12:00"
+    },
+    {
+      "id": "ssu-drag-bingo-with-anne-tique-ultraviolet-traf",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "title": "Drag Bingo With Anne Tique & Ultraviolet (TRAF)",
+      "url": "https://www.thessu.ca/ssu-events/drag-bingo-with-anne-tique-ultraviolet-traf",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1797449020581-IGINMJYT1KVR0ZVVE744/Winter+Social+-+Square.png?format=750w",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "7"
+      },
+      "excerpt": "Join your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!",
+      "last_occurrence_ends_at": "2027-01-08T01:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-07",
+          "date_text": "Thursday, January 7, 2027",
+          "time_12h": "6:00 PM",
+          "time_24h": "18:00"
+        }
+      ],
+      "address": {
+        "venue": "The Marquee, Trafalgar Campus",
+        "lines": [
+          "The Marquee, Trafalgar Campus",
+          "1430 Trafalgar Road",
+          "Ontario, ON, L6H 2L1"
+        ],
+        "map_url": "http://maps.google.com?q=43.4690664,-79.70004109999999"
+      },
+      "categories": [
+        "FREE"
+      ],
+      "tags": [
+        "wellness month",
+        "drag bingo"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Drag%20Bingo%20With%20Anne%20Tique%20%26%20Ultraviolet%20%28TRAF%29&dates=20270107T230000Z/20270108T010000Z&location=The%20Marquee%2C%20Trafalgar%20Campus%2C%201430%20Trafalgar%20Road%2C%20Ontario%2C%20ON%2C%20L6H%202L1",
+      "ics_url": "https://www.thessu.ca/ssu-events/drag-bingo-with-anne-tique-ultraviolet-traf?format=ical",
+      "description": "RESERVE YOUR SPOT | All Ages | Sheridan Students, Staff & Faculty\nDrop in for some sass & pizazz 💅😉\nWant to know what happens when the vintage style Anne Tique meets the very vibrant vixen of Guelph - Ultraviolet? Well, get ready to SLAY your evening away with a night full of fun drag, bingo, and so much more!🎉\nJanuary 7th\nMake the first week of your college power-packed and maybe spill some tea with the Drag Queens to find your community this Winter Semester! Drop in, enjoy the drag show, try your hand at winning bingo, and grab a little bite to keep your energy up throughout the evening!🍕 Limited spots available. REGISTER NOW.\nAbout Anne Tique & Ultraviolet from The Doll Laus\nDOLL HAUS EVENTS debuted in December 2020 at the Albion Hotel in Guelph. Since then, we have performed all over Guelph as well as KW, Georgetown, Cambridge, London, and more. DOLL HAUS EVENTS is headlined by Anne Tique Doll and Ultraviolet, two of the brightest stars in the Ontario drag scene. ANNE TIQUE DOLL is a vintage-style queen in a modern package. She will serve you looks and face along with her trademark style of humour. ULTRAVIOLET is the vibrant vixen of Guelph. She will serve you splits, kicks, and tricks and bring the house down.\nHere’s What You Should Know About Drag Bingo With Anne Tique & Ultraviolet (TRAF)\nThis free, drop-in event is happening from 6:00 PM to 8:00 PM on Thursday, January 7th, at The Marquee, Trafalgar Campus.\nOpen to Sheridan Students, Staff & Faculty\nThis is a drop-in event; no registration or tickets are required\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Jan",
+      "day": "7",
+      "time": "6:00 PM",
+      "venue": "The Marquee, Trafalgar Campus",
+      "time_24h": "18:00"
+    },
+    {
+      "id": "ssu-ssu-presents-winter-social-dav-january-2027",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "title": "SSU Presents: Winter Social (DAV)",
+      "url": "https://www.thessu.ca/ssu-events/ssu-presents-winter-social-dav-january-2027",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1797449020581-IGINMJYT1KVR0ZVVE744/Winter+Social+-+Square.png?format=750w",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "8"
+      },
+      "excerpt": "Bring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.",
+      "last_occurrence_ends_at": "2027-01-09T01:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-08",
+          "date_text": "Friday, January 8, 2027",
+          "time_12h": "12:00 PM",
+          "time_24h": "12:00"
+        }
+      ],
+      "address": {
+        "venue": "The Den, Davis Campus",
+        "lines": [
+          "The Den, Davis Campus",
+          "7899 McLaughlin Road",
+          "Brampton, ON, L6Y 5H9"
+        ],
+        "map_url": "http://maps.google.com?q=43.6563476,-79.7369963"
+      },
+      "categories": [
+        "FREE",
+        "Davis"
+      ],
+      "tags": [
+        "wellness month"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Winter%20Social%20%28DAV%29&dates=20270108T170000Z/20270109T010000Z&location=The%20Den%2C%20Davis%20Campus%2C%207899%20McLaughlin%20Road%2C%20Brampton%2C%20ON%2C%20L6Y%205H9",
+      "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-winter-social-dav-january-2027?format=ical",
+      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students, Staff & Faculty\nBegin Your Semester With High Energy & Laughs🎉\nNew to Sheridan or back for more? Start the term with us! For one day only, The Den at the Davis campus will transform into a winter social with a live Vinyl DJ, FREE lunch, a chance to play the all-new GTA 6, and plenty of ways to meet your people and find your community.\nJanuary 8th\nMake your first hangout of the year more energy-packed and full of eventful activities with the SSU! Drop by the FREE drop-in event between classes, grab a mocktail, or just get a fun caricature and see who you meet. Every campus friendship starts somewhere, and let the SSU Winter Social be that place! 👀\nWho Are We Partnerning With?\nHere’s What You Should Know About SSU Presents: Winter Social (DAV)\nThis free, drop-in event is happening from 12:00 PM to 8:00 PM on Friday, January 8, 2027, at The Den on our Davis Campus.\nOpen to Sheridan Students, Staff, and Faculty members\nThis is a drop-in event; no registration or tickets are required\nThe SSU Presents: Winter Social event will begin at 12:00 P.M. and end at 8:00 P.M., with the following events happening: We will begin the day with some high-energy beats from Record Collective DJ from 12 P.M. to 4 P.M. 🎧 A quick lunch from Food Factory from 12 P.M. to 3 P.M. and mocktails from OzMixologist ‍🍹 ‍from 12 P.M. to 4 P.M. Drop by to see live ice sculpting 🧊 or get a few caricature sketches of yourself from 12 P.M. to 3 P.M. Enjoy the Indigenous Hoop dance performance by Ascension Harjo from 2 P.M. to 3 P.M. Drop by for a gaming session of GTA 6, FIFA, and other exciting games with We Got Game from 12 P.M. to 5 P.M.! 🎮 End the night with a dose of laughter with Sabeen Sadiq & Ashwyn Singh from 6:00 P.M. to 8:00 P.M.! Don’t forget to REGISTER for some giggles and loud laughs.\nThe SSU Presents: Winter Social event will begin at 12:00 P.M. and end at 8:00 P.M., with the following events happening:\nWe will begin the day with some high-energy beats from Record Collective DJ from 12 P.M. to 4 P.M. 🎧\nA quick lunch from Food Factory from 12 P.M. to 3 P.M. and mocktails from OzMixologist ‍🍹 ‍from 12 P.M. to 4 P.M.\nDrop by to see live ice sculpting 🧊 or get a few caricature sketches of yourself from 12 P.M. to 3 P.M.\nEnjoy the Indigenous Hoop dance performance by Ascension Harjo from 2 P.M. to 3 P.M.\nDrop by for a gaming session of GTA 6, FIFA, and other exciting games with We Got Game from 12 P.M. to 5 P.M.! 🎮\nEnd the night with a dose of laughter with Sabeen Sadiq & Ashwyn Singh from 6:00 P.M. to 8:00 P.M.! Don’t forget to REGISTER for some giggles and loud laughs.\nPlease be respectful while using the gaming consoles, and let every student get an opportunity at the gaming booth.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Jan",
+      "day": "8",
+      "time": "12:00 PM",
+      "venue": "The Den, Davis Campus",
+      "time_24h": "12:00"
+    },
+    {
+      "id": "ssu-comedy-night-with-ashwyn-sabeen-dav-2027",
+      "source": "ssu",
+      "source_name": "SSU",
+      "source_url": "https://www.thessu.ca/events",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "title": "Comedy Night with Ashwyn & Sabeen (DAV)",
+      "url": "https://www.thessu.ca/ssu-events/comedy-night-with-ashwyn-sabeen-dav-2027",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/554b8150e4b01cb58c517c75/1797449020581-IGINMJYT1KVR0ZVVE744/Winter+Social+-+Square.png?format=750w",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "8"
+      },
+      "excerpt": "Whether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.",
+      "last_occurrence_ends_at": "2027-01-09T01:00:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-08",
+          "date_text": "Friday, January 8, 2027",
+          "time_12h": "6:00 PM",
+          "time_24h": "18:00"
+        }
+      ],
+      "address": {
+        "venue": "The Den, Davis Campus",
+        "lines": [
+          "The Den, Davis Campus",
+          "7899 McLaughlin Road",
+          "Brampton, ON, L6Y 5H9"
+        ],
+        "map_url": "http://maps.google.com?q=43.6563476,-79.7369963"
+      },
+      "categories": [
+        "FREE"
+      ],
+      "tags": [
+        "wellness month",
+        "comedy"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Comedy%20Night%20with%20Ashwyn%20%26%20Sabeen%20%28DAV%29&dates=20270108T230000Z/20270109T010000Z&location=The%20Den%2C%20Davis%20Campus%2C%207899%20McLaughlin%20Road%2C%20Brampton%2C%20ON%2C%20L6Y%205H9",
+      "ics_url": "https://www.thessu.ca/ssu-events/comedy-night-with-ashwyn-sabeen-dav-2027?format=ical",
+      "description": "RESERVE YOUR SPOT | All Ages | Sheridan Students, Staff & Faculty\nLoud laughs + FREE Snacks = Night To Remember😹\nThe hilarious Ashwyn Singh is back at Sheridan! Experience a witty and high-energy comedy show! Joining him is a local favourite, Sabeen Sadiq, ready to warm up the crowd with their punchlines.\nJanuary 8th\nWhether you're a comedy fan or just looking for a fun night out, this is the place to be. This event is part of the January wellness initiative to boost your social and mental health through laughter, giggles, and a serotonin boost!😂 Limited spots available. REGISTER NOW!\nAbout Ashwyn Singh & Sabeen Sadiq\nFollow Ashwyn on Instagram & Tik Tok for more exciting content.\nAshwyn Singh is a standup comedian, musician, and writer whose work blends incisive humor with heartfelt social commentary. An Indian immigrant turned Canadian resident, Ashwyn draws on his unique perspective to explore themes of cultural identity, immigration, and family with wit and relatability. His viral Desi Translations series, which has over 40 million views, celebrates the artistry of Hindi and Urdu lyrics by reinterpreting everyday English phrases. Beyond social media, Ashwyn’s stand-up comedy tackles social issues like immigration, religion, politics, mental health, and global conflicts, highlighting the hypocrisy in human behavior with sharp humor. Watch his stand-up videos Indian Dismantles Racism in Canada , Crowd Work in UK\nFollow Sabeen on Instagram and TikTok for more content.\nSabeen Sadiq is a stand up comic, actor, and writer based in New York. Her comedy has been described as whimsically honest and even “I didn't think she'd talk about that” with topics including her Muslim upbringing and family dysfunction along with her garbage dating life. Sabeen just released her first comedy album, Perfect Daughter, with Comedy Records, and it can be streamed on iTunes, Spotify, and wherever you listen to your music. Sabeen most recently played the lead in the Becoming America Anthology produced by Pop Culture Collaboration. She also played the lead in the digital series CODE SWITCHED. Sabeen tours across the country as a stand-up comic and has featured for Beth Stelling, Hasan Minhaj, and Mo Amer to name a few. She's also performed at San Francisco Sketchfest, Limestone Comedy Festival, and several others. Watch Sabeen’s stand-up set for her humorous take !\nHere’s What You Should Know About Comedy Night (DAV)\nThis free, drop-in event is happening from 6:00 PM to 8:00 PM on Friday, January 8th, at The Den, Davis Campus.\nOpen to Sheridan Students, Staff & Faculty\nThis is a drop-in event; no registration or tickets are required\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "month": "Jan",
+      "day": "8",
+      "time": "6:00 PM",
+      "venue": "The Den, Davis Campus",
+      "time_24h": "18:00"
+    },
+    {
       "id": "ssu-lunch-with-the-ssu-board-of-directors-all-campuses",
       "source": "ssu",
       "source_name": "SSU",
@@ -833,7 +1078,7 @@
       ],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Lunch%20With%20The%20SSU%20Board%20of%20Directors%20%28All%20Campuses%29&dates=20270114T160000Z/20270311T180000Z&location=ALL%20CAMPUSES",
       "ics_url": "https://www.thessu.ca/ssu-events/lunch-with-the-ssu-board-of-directors-all-campuses?format=ical",
-      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students Only\nGrab Lunch, Meet The Board & Learn About Governance\nJoin your elected SSU Board of Directors for an informal lunchtime meet-and-greet! 🥪 Enjoy a complimentary lunch, connect with your student representatives, and ask anything you've been wondering about the Sheridan Student Union. 🤝\nJanuary 14th @ HMC February 3rd @ DAV March 11th @ TRAF\nNo registration, no presentation, and no agenda. Stop by between classes and stay for five minutes or the whole hour. Ask a question, share an idea, or simply say hello. Not sure what to ask? Try \"What does the SSU do for my campus?\" or \"How can I get involved with the SSU?”\nHere’s What You Should Know About Lunch With The SSU Board of Directors (All Campuses)\nThis free, drop-in event is happening across all campuses from 11:00 A.M. to 1:00 P.M. on the following days: Thursday, January 14, 2027 in the Clubs Space at HMC campus. Wednesday, February 3, 2027 in the Quiet Space at Davis campus. Thursday, March 11, 2027 in the Student Centre Atrium at Trafalgar campus.\nThis free, drop-in event is happening across all campuses from 11:00 A.M. to 1:00 P.M. on the following days:\nThursday, January 14, 2027 in the Clubs Space at HMC campus.\nWednesday, February 3, 2027 in the Quiet Space at Davis campus.\nThursday, March 11, 2027 in the Student Centre Atrium at Trafalgar campus.\nPlease note that food options will be available to accommodate a variety of dietary needs and restrictions.\nOpen to Sheridan Students Only\nThis is a drop-in event; no registration or tickets are required\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact ssui.cro@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact ssui.cro@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "description": "FREE DROP-IN EVENT | All Ages | Sheridan Students Only\nGrab Lunch, Meet The Board & Learn About Governance\nJoin your elected SSU Board of Directors for an informal lunchtime meet-and-greet! 🥪 Enjoy a complimentary lunch, connect with your student representatives, and ask anything you've been wondering about the Sheridan Student Union. 🤝\nJanuary 14th @ HMC February 3rd @ DAV March 11th @ TRAF\nNo registration, no presentation, and no agenda. Stop by between classes and stay for five minutes or the whole hour. Ask a question, share an idea, or simply say hello. Not sure what to ask? Try \"What does the SSU do for my campus?\" or \"How can I get involved with the SSU?”\nHere’s What You Should Know About Lunch With The SSU Board of Directors (All Campuses)\nThis free, drop-in event is happening across all campuses from 11:00 A.M. to 1:00 P.M. on the following days: Thursday, January 14, 2027 in the Clubs Space at HMC campus. Wednesday, February 3, 2027 in the Quiet Space at Davis campus. Thursday, March 11, 2027 in the Student Centre Atrium at Trafalgar campus.\nThis free, drop-in event is happening across all campuses from 11:00 A.M. to 1:00 P.M. on the following days:\nThursday, January 14, 2027 in the Clubs Space at HMC campus.\nWednesday, February 3, 2027 in the Quiet Space at Davis campus.\nThursday, March 11, 2027 in the Student Centre Atrium at Trafalgar campus.\nPlease note that food options will be available to accommodate a variety of dietary needs and restrictions.\nOpen to Sheridan Students Only\nThis is a drop-in event; no registration or tickets are required\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact ssui.cro@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support, please feel free to contact ssui.cro@sheridancollege.ca\nPlease specify the [Event Name] you have questions about in your email subject line .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
       "month": "Jan",
       "day": "14",
       "time": "11:00 AM",
@@ -1047,7 +1292,7 @@
       "tags": [],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Raptors%20Night%20Out%3A%20Toronto%20Raptors%20vs.%20Portland%20Trail%20Blazers%20%28off-campus%29&dates=20270305T223000Z/20270306T033000Z&location=Scotiabank%20Arena%2C%2040%20Bay%20Street%2C%20Toronto%2C%20ON%2C%20M5J%202X2",
       "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-raptors-night-out-toronto-raptors-vs-portland-trail-blazers-off-campus-2027?format=ical",
-      "description": "GET YOUR TICKETS NOW | $50/ticket | All-Ages | Open to Sheridan Students + 2 Guests | Transportation included & Mandatory | All attendees must have their own ticket\nLet’s go Raptors! 🦖🏀\nSwap the textbooks for a night of fun and join the SSU for our 12th Annual Raptors Night Out! 🏀 Watch the Toronto Raptors take on the Portland Trail Blazers at Scotiabank Arena for an electrifying evening filled with dunks, high stakes, and nonstop excitement! 🔥\nMarch 5th, 2027\nWhether you're a lifelong Raptors fan or attending your first game, this is the perfect holiday gift 🎁 for the basketball fan in your life or a great opportunity to enjoy a night out with friends and take a break from the classroom. Tickets sell out fast, so don't miss out. Grab yours now! 🦖🏀\nHere’s What You Should Know About SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM Transportation will be provided from all campuses at the ‘Big S’. On-campus pick-up time: 5:30 PM. Event Wrap-Up Time (head back to campus): 10:30 PM. Taking the bus is mandatory for this event. Wristbands will be given before loading the bus. NO LARGE BAGS/BACKPACKS ALLOWED.\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM\nTransportation will be provided from all campuses at the ‘Big S’.\nOn-campus pick-up time: 5:30 PM.\nEvent Wrap-Up Time (head back to campus): 10:30 PM.\nTaking the bus is mandatory for this event. Wristbands will be given before loading the bus.\nNO LARGE BAGS/BACKPACKS ALLOWED.\nOpen to Sheridan Students and Staff + 2 Guests. All attendees must purchase a ticket.\nSheridan Students must show their One Cards to get onto the bus.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nBag Policy No large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE . Small purses/crossbody bags are allowed and will be searched by security. For more information on the venue policies, click HERE . The SSU is not responsible for helping you figure out what to do with your bags .\nBag Policy\nNo large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE .\nSmall purses/crossbody bags are allowed and will be searched by security.\nFor more information on the venue policies, click HERE .\nThe SSU is not responsible for helping you figure out what to do with your bags .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
+      "description": "GET YOUR TICKETS NOW | $50/ticket | All-Ages | Open to Sheridan Students + 2 Guests | Transportation included & Mandatory | All attendees must have their own ticket\nLet’s go Raptors! 🦖🏀\nSwap the textbooks for a night of fun and join the SSU for our 12th Annual Raptors Night Out! 🏀 Watch the Toronto Raptors take on the Portland Trail Blazers at Scotiabank Arena for an electrifying evening filled with dunks, high stakes, and nonstop excitement! 🔥\nMarch 5th, 2027\nWhether you're a lifelong Raptors fan or attending your first game, this is the perfect holiday gift 🎁 for the basketball fan in your life or a great opportunity to enjoy a night out with friends and take a break from the classroom. Tickets sell out fast, so don't miss out. Grab yours now! 🦖🏀\nHere’s What You Should Know About SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM Transportation will be provided from all campuses at the ‘Big S’. On-campus pick-up time: 5:30 PM. Event Wrap-Up Time (head back to campus): 10:30 PM. Taking the bus is mandatory for this event. Wristbands will be given before loading the bus. NO LARGE BAGS/BACKPACKS ALLOWED.\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM\nTransportation will be provided from all campuses at the ‘Big S’.\nOn-campus pick-up time: 5:30 PM.\nEvent Wrap-Up Time (head back to campus): 10:30 PM.\nTaking the bus is mandatory for this event. Wristbands will be given before loading the bus.\nNO LARGE BAGS/BACKPACKS ALLOWED.\nOpen to Sheridan Students and Staff + 2 Guests. All attendees must purchase a ticket.\nSheridan Students must show their One Cards to get onto the bus.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nBag Policy No large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE . Small purses/crossbody bags are allowed and will be searched by security. For more information on the venue policies, click HERE . The SSU is not responsible for helping you figure out what to do with your bags .\nBag Policy\nNo large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE .\nSmall purses/crossbody bags are allowed and will be searched by security.\nFor more information on the venue policies, click HERE .\nThe SSU is not responsible for helping you figure out what to do with your bags .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\n🏀Take a break from the books and join the SSU for our 12th Annual Raptors Night Out! Cheer on the Toronto Raptors as they face the Portland Trail Blazers at Scotiabank Arena for a night of basketball, excitement, and unforgettable memories. 🎉 It sells out fast so get your tickets now!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
       "month": "Mar",
       "day": "5",
       "time": "5:30 PM",

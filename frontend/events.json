@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T17:11:30+00:00",
-  "generated_at": "2026-12-17T17:11:30+00:00",
+  "last_updated": "2026-12-18T16:44:20+00:00",
+  "generated_at": "2026-12-18T16:44:20+00:00",
   "sources": {
     "ssu": {
       "name": "SSU",
       "source_url": "https://www.thessu.ca/events",
-      "last_attempt": "2026-12-17T17:11:30+00:00",
-      "last_success": "2026-12-17T17:11:30+00:00",
+      "last_attempt": "2026-12-18T16:44:20+00:00",
+      "last_success": "2026-12-18T16:44:20+00:00",
       "status": "ok",
       "error": null,
       "count": 11
@@ -15,17 +15,17 @@
     "clubs": {
       "name": "Sheridan Clubs",
       "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "last_attempt": "2026-12-17T17:11:30+00:00",
-      "last_success": "2026-12-17T17:11:30+00:00",
+      "last_attempt": "2026-12-18T16:44:20+00:00",
+      "last_success": "2026-12-18T16:44:20+00:00",
       "status": "ok",
       "error": null,
-      "count": 6
+      "count": 3
     },
     "edge": {
       "name": "EDGE",
       "source_url": "https://www.eventbrite.ca/o/edge-13162231152",
-      "last_attempt": "2026-12-17T17:11:30+00:00",
-      "last_success": "2026-12-17T17:11:30+00:00",
+      "last_attempt": "2026-12-18T16:44:20+00:00",
+      "last_success": "2026-12-18T16:44:20+00:00",
       "status": "ok",
       "error": null,
       "count": 0
@@ -33,17 +33,17 @@
     "sheridan": {
       "name": "Sheridan College",
       "source_url": "https://www.sheridancollege.ca/events",
-      "last_attempt": "2026-12-17T17:11:30+00:00",
-      "last_success": "2026-12-17T17:11:30+00:00",
+      "last_attempt": "2026-12-18T16:44:20+00:00",
+      "last_success": "2026-12-18T16:44:20+00:00",
       "status": "ok",
       "error": null,
-      "count": 3
+      "count": 4
     },
     "theatre": {
       "name": "Theatre Sheridan",
       "source_url": "https://www.sheridancollege.ca/theatre/whats-on",
-      "last_attempt": "2026-12-17T17:11:30+00:00",
-      "last_success": "2026-12-17T17:11:30+00:00",
+      "last_attempt": "2026-12-18T16:44:20+00:00",
+      "last_success": "2026-12-18T16:44:20+00:00",
       "status": "ok",
       "error": null,
       "count": 7
@@ -51,14 +51,14 @@
     "radio": {
       "name": "SheridanLife Radio",
       "source_url": "https://www.sheridanliferadio.ca/events",
-      "last_attempt": "2026-12-17T17:11:30+00:00",
-      "last_success": "2026-12-17T17:11:30+00:00",
+      "last_attempt": "2026-12-18T16:44:20+00:00",
+      "last_success": "2026-12-18T16:44:20+00:00",
       "status": "ok",
       "error": null,
       "count": 4
     }
   },
-  "count": 31,
+  "count": 29,
   "events": [
     {
       "id": "sheridan-navigating-osap-winter",
@@ -98,6 +98,7 @@
         "map_url": null
       },
       "categories": [
+        "Admissions",
         "Online"
       ],
       "tags": [
@@ -284,164 +285,6 @@
       "time_24h": "11:00"
     },
     {
-      "id": "clubs-338860",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "title": "Face It's Fall 27 End of Term Movie & Cookie Decorating Event",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/338860",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/a729cbb9-0fe8-40fc-ad29-9ab03e230513a02f21a2-9360-4ae7-bca9-6c557710bf27.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "17"
-      },
-      "excerpt": "Join us as we celebrate the end of the term and the holidays! We will gather for a time to socialize, decorate cookies, and watch a movie! We are looking forward to having you join!",
-      "last_occurrence_ends_at": "2026-12-17T19:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-17",
-          "date_text": "Thursday, December 17, 2026",
-          "time_12h": "11:00 AM",
-          "time_24h": "11:00"
-        }
-      ],
-      "address": {
-        "venue": "Clubs Room - HMC C202",
-        "lines": [
-          "Clubs Room - HMC C202"
-        ],
-        "map_url": "http://maps.google.com?q=Clubs%20Room%20-%20HMC%20C202"
-      },
-      "categories": [
-        "Social"
-      ],
-      "tags": [
-        "Face It (HMC)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Face%20It%27s%20Fall%2027%20End%20of%20Term%20Movie%20%26%20Cookie%20Decorating%20Event&dates=20261217T160000Z/20261217T190000Z&location=Clubs%20Room%20-%20HMC%20C202",
-      "ics_url": null,
-      "description": "Join us as we celebrate the end of the term and the holidays! We will gather for a time to socialize, decorate cookies, and watch a movie! We are looking forward to having you join!",
-      "engage_id": "338860",
-      "organizations": [
-        "Face It (HMC)"
-      ],
-      "rsvp_total": 2,
-      "is_online": false,
-      "month": "Dec",
-      "day": "17",
-      "time": "11:00 AM",
-      "venue": "Clubs Room - HMC C202",
-      "time_24h": "11:00"
-    },
-    {
-      "id": "clubs-339034",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "title": "Cozy Book Drive + Swap",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/339034",
-      "image_url": "https://static.campuslabsengage.com/discovery/images/events/social.jpg",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "17"
-      },
-      "excerpt": "Join us for a cozy book drive where you can come swap books with fellow book lovers that you think they would like! All kinds of books are welcomed, from horror and fantasy, to non-fiction and Nat…",
-      "last_occurrence_ends_at": "2026-12-18T00:30:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-17",
-          "date_text": "Thursday, December 17, 2026",
-          "time_12h": "5:00 PM",
-          "time_24h": "17:00"
-        }
-      ],
-      "address": {
-        "venue": "Sheridan College, Trafalgar Campus",
-        "lines": [
-          "Sheridan College, Trafalgar Campus"
-        ],
-        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
-      },
-      "categories": [
-        "Academic/Educational",
-        "Social"
-      ],
-      "tags": [
-        "Maker Lounge (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Cozy%20Book%20Drive%20%2B%20Swap&dates=20261217T220000Z/20261218T003000Z&location=Sheridan%20College%2C%20Trafalgar%20Campus",
-      "ics_url": null,
-      "description": "Join us for a cozy book drive where you can come swap books with fellow book lovers that you think they would like! All kinds of books are welcomed, from horror and fantasy, to non-fiction and Nat Geographic. We'd love to read them all! You can also come donate books you don't need/want anymore. Books that are donated will be donated to a charity or library where kids and youth will be able to read over the Winter Break.",
-      "engage_id": "339034",
-      "organizations": [
-        "Maker Lounge (Trafalgar)"
-      ],
-      "rsvp_total": 1,
-      "is_online": false,
-      "month": "Dec",
-      "day": "17",
-      "time": "5:00 PM",
-      "venue": "Sheridan College, Trafalgar Campus",
-      "time_24h": "17:00"
-    },
-    {
-      "id": "clubs-339441",
-      "source": "clubs",
-      "source_name": "Sheridan Clubs",
-      "source_url": "https://sheridancollege.campuslabs.ca/engage/events",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "title": "SWIFT Holiday Movie Night!",
-      "url": "https://sheridancollege.campuslabs.ca/engage/event/339441",
-      "image_url": "https://se-images.campuslabs.ca/clink/images/eb05e79f-26ea-481c-9dc6-e1da849a8d5394bc8f43-73d4-4394-8096-a259265ba8ab.png?preset=med-w",
-      "list_date_box": {
-        "month": "Dec",
-        "day": "17"
-      },
-      "excerpt": "Join us for a chill movie night to celebrate the end of the semester and the winter holidays! BYO Blankets, we provide the snacks, warm drinks, and holiday movie! This is a relaxed event to…",
-      "last_occurrence_ends_at": "2026-12-18T02:00:00+00:00",
-      "occurrences": [
-        {
-          "date": "2026-12-17",
-          "date_text": "Thursday, December 17, 2026",
-          "time_12h": "7:00 PM",
-          "time_24h": "19:00"
-        }
-      ],
-      "address": {
-        "venue": "Sheridan College",
-        "lines": [
-          "Sheridan College"
-        ],
-        "map_url": "http://maps.google.com?q=43.46906,-79.70004"
-      },
-      "categories": [
-        "Social"
-      ],
-      "tags": [
-        "Free Food",
-        "Sheridan Women in Film and Television (Trafalgar)"
-      ],
-      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SWIFT%20Holiday%20Movie%20Night%21&dates=20261218T000000Z/20261218T020000Z&location=Sheridan%20College",
-      "ics_url": null,
-      "description": "Join us for a chill movie night to celebrate the end of the semester and the winter holidays! BYO Blankets, we provide the snacks, warm drinks, and holiday movie!\nThis is a relaxed event to socialize, enjoy a movie, and meet one last time before the semester is over. Feel free to bring friends, all are welcome to attend!",
-      "engage_id": "339441",
-      "organizations": [
-        "Sheridan Women in Film and Television (Trafalgar)"
-      ],
-      "rsvp_total": 3,
-      "is_online": false,
-      "month": "Dec",
-      "day": "17",
-      "time": "7:00 PM",
-      "venue": "Sheridan College",
-      "time_24h": "19:00"
-    },
-    {
       "id": "clubs-338695",
       "source": "clubs",
       "source_name": "Sheridan Clubs",
@@ -489,7 +332,7 @@
       "organizations": [
         "Sheridan Filipino Student Association (Trafalgar)"
       ],
-      "rsvp_total": 9,
+      "rsvp_total": 11,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -543,7 +386,7 @@
       "organizations": [
         "Sheridan Robotics Club (Davis)"
       ],
-      "rsvp_total": 13,
+      "rsvp_total": 14,
       "is_online": false,
       "month": "Dec",
       "day": "18",
@@ -700,6 +543,57 @@
       "time": "12:00 PM",
       "venue": "Trafalgar Campus",
       "time_24h": "12:00"
+    },
+    {
+      "id": "sheridan-explore-sheridan-information-sessions",
+      "source": "sheridan",
+      "source_name": "Sheridan College",
+      "source_url": "https://www.sheridancollege.ca/events",
+      "start_date": "2027-01-06",
+      "end_date": "2027-03-31",
+      "title": "Explore Sheridan Information Sessions",
+      "url": "https://www.sheridancollege.ca/events/2027/01/explore-sheridan-information-sessions",
+      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/background-images/about-sheridan_background-header.jpg?rev=e7845ab8e82248a4bd1b2fe31edc7a11&w=1024&hash=58200A6C09B66AD009B8E70F5E314A6F",
+      "list_date_box": {
+        "month": "Jan",
+        "day": "6"
+      },
+      "excerpt": "Get a closer look at what studying at Sheridan could mean for you. Whether you're discovering Sheridan for the first time or already have a program in mind, our free online information sessions help…",
+      "last_occurrence_ends_at": "2027-04-01T03:59:00+00:00",
+      "occurrences": [
+        {
+          "date": "2027-01-06",
+          "date_text": "Wednesday, January 6, 2027",
+          "time_12h": "12:00 AM",
+          "time_24h": "00:00"
+        },
+        {
+          "date": "2027-03-31",
+          "date_text": "Wednesday, March 31, 2027",
+          "time_12h": "12:00 AM",
+          "time_24h": "00:00"
+        }
+      ],
+      "address": {
+        "venue": "Sheridan College",
+        "lines": [
+          "Sheridan College"
+        ],
+        "map_url": "http://maps.google.com?q=Sheridan%20College"
+      },
+      "categories": [],
+      "tags": [
+        "Sheridan College"
+      ],
+      "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Explore%20Sheridan%20Information%20Sessions&dates=20270106T050000Z/20270401T035900Z&location=Sheridan%20College",
+      "ics_url": null,
+      "description": "Get a closer look at what studying at Sheridan could mean for you. Whether you're discovering Sheridan for the first time or already have a program in mind, our free online information sessions help you make informed decisions about your future.\nEvery session focuses on a specific topic and includes a live Q&A, so you can ask questions directly to Sheridan representatives in real time.\nWhat you'll discover\nPrograms and career pathways.\nAdmissions and application guidance.\nCredit transfer and pathway opportunities.\nStudent services and accessibility supports.\nIndustry insights and academic experiences.\nWebinar Schedule\nJanuary\nYour guide to applying to Sheridan through Ontario Colleges\nJanuary 6, 2027\n6–7 p.m.\nEarly Childhood Education\nJanuary 20, 2027\n12–1 p.m.\nGet credit for what you know\nJanuary 21, 2027\nMakeup for Media and Creative Arts\nJanuary 27, 2027\n2–3 p.m.\nFebruary\nChild and Youth Care\nFebruary 3, 2027\nMedia Fundamentals\nFebruary 10, 2027\nSocial Service Worker\nFebruary 17, 2027\nGraphic Design – Creative Strategies Graphic Design – Creative Practice\nFebruary 18, 2027\nApplied Health Sciences Athletic Therapy, Honours Bachelor of\nFebruary 24, 2027\nMarch\nArchitectural Technician – Sustainable Design Architectural Technology – Sustainable Design Construction Engineering Technician – Sustainability\nMarch 3, 2027\nSocial Service Worker - Gerontology\nElectromechanical Engineering Technician – Mechatronics and Robotics\nMarch 10, 2027\nExperiential Design, Honours Bachelor of\nMarch 17, 2027\nComputer Science, Honours Bachelor of\nMarch 24, 2027\nInteraction Design, Honours Bachelor of\nWelding and Fabrication Technician\nMarch 31, 2027\nQuestions?\nFor questions about the Winter Webinar Series, please contact:\nMary Kate Grey On-Campus Student Recruitment Supervisor marykate.grey@sheridancollege.ca",
+      "is_online": false,
+      "month": "Jan",
+      "day": "6",
+      "time": "12:00 AM",
+      "venue": "Sheridan College",
+      "time_24h": "00:00"
     },
     {
       "id": "radio-slr-volunteer-meeting-2027-01-06",
@@ -1484,10 +1378,10 @@
         ],
         "map_url": "http://maps.google.com?q=43.6432548,-79.379289"
       },
-      "categories": [
-        "Off-Campus"
+      "categories": [],
+      "tags": [
+        "off campus trip"
       ],
-      "tags": [],
       "google_calendar_url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SSU%20Presents%3A%20Raptors%20Night%20Out%3A%20Toronto%20Raptors%20vs.%20Portland%20Trail%20Blazers%20%28off-campus%29&dates=20270305T223000Z/20270306T033000Z&location=Scotiabank%20Arena%2C%2040%20Bay%20Street%2C%20Toronto%2C%20ON%2C%20M5J%202X2",
       "ics_url": "https://www.thessu.ca/ssu-events/ssu-presents-raptors-night-out-toronto-raptors-vs-portland-trail-blazers-off-campus-2027?format=ical",
       "description": "GET YOUR TICKETS NOW | $50/ticket | All-Ages | Open to Sheridan Students + 2 Guests | Transportation included & Mandatory | All attendees must have their own ticket\nLet’s go Raptors! 🦖🏀\nSwap the textbooks for a night of fun and join the SSU for our 12th Annual Raptors Night Out! 🏀 Watch the Toronto Raptors take on the Portland Trail Blazers at Scotiabank Arena for an electrifying evening filled with dunks, high stakes, and nonstop excitement! 🔥\nMarch 5th, 2027\nWhether you're a lifelong Raptors fan or attending your first game, this is the perfect holiday gift 🎁 for the basketball fan in your life or a great opportunity to enjoy a night out with friends and take a break from the classroom. Tickets sell out fast, so don't miss out. Grab yours now! 🦖🏀\nHere’s What You Should Know About SSU Presents: Raptors Night Out: Toronto Raptors vs. Portland Trail Blazers (off-campus)\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM Transportation will be provided from all campuses at the ‘Big S’. On-campus pick-up time: 5:30 PM. Event Wrap-Up Time (head back to campus): 10:30 PM. Taking the bus is mandatory for this event. Wristbands will be given before loading the bus. NO LARGE BAGS/BACKPACKS ALLOWED.\nThis off-campus event is happening on Friday, March 5th, 2027 from 5:30 PM to 10:30 PM\nTransportation will be provided from all campuses at the ‘Big S’.\nOn-campus pick-up time: 5:30 PM.\nEvent Wrap-Up Time (head back to campus): 10:30 PM.\nTaking the bus is mandatory for this event. Wristbands will be given before loading the bus.\nNO LARGE BAGS/BACKPACKS ALLOWED.\nOpen to Sheridan Students and Staff + 2 Guests. All attendees must purchase a ticket.\nSheridan Students must show their One Cards to get onto the bus.\nSheridan Student Union is committed to providing accommodations for our events to everyone. If you require any additional support please feel free to contact danny.connelly@sheridancollege.ca Please specify the [Event Name] you have questions about in your email subject line .\nBag Policy No large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE . Small purses/crossbody bags are allowed and will be searched by security. For more information on the venue policies, click HERE . The SSU is not responsible for helping you figure out what to do with your bags .\nBag Policy\nNo large bags or backpacks will be allowed inside the bus. No exceptions.‍ ScotiaBank Arena does not allow large bags/backpacks, etc. Kindly read the venue’s bag policy HERE .\nSmall purses/crossbody bags are allowed and will be searched by security.\nFor more information on the venue policies, click HERE .\nThe SSU is not responsible for helping you figure out what to do with your bags .\nHouse Rules & Student Code of Conduct Sheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nHouse Rules & Student Code of Conduct\nSheridan Student Union is committed to creating spaces safe and welcoming spaces for all. The Student Code of Conduct is applicable to all students and guests. Any intolerant behaviour, discrimination or harassment towards fellow students, staff or external partners will not be tolerated. Read the House Rules & Student Code of Conduct\nNotice of Photography Notice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nNotice of Photography\nNotice of Filming and Photography: Please note that photography, audio and video recording may occur at this event. By registering for and/or attending this event, you consent to such recorded media and its publication, release, reproduction or exhibition at the discretion of Sheridan Student Union Inc.\nMORE EVENTS…\nBring in the first week of your Winter semester with the SSU at The Station of your HMC campus on January 6th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, and did we mention exclusive access to play GTA 6.\nBring in the first week of your Winter semester with the SSU at The Station of your Trafalgar campus on January 7th, from 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, Drag Bingo, and did we mention exclusive access to play GTA 6.\nJoin your SSU for a fun-filled evening as part of the SSU Presents: Winter Social at The Marquee, 6:00 P.M. onwards on January 7th. Book your spot to get all the tea from the amazing Drag Queens, Anne Tique and Ultraviolet of The Doll Haus Events!\nBring in the first week of your Winter semester with the SSU at The Den of your Davis campus on January 8th, 12:00 P.M. onwards. There’ll be mocktails, live ice sculpting, a live DJ, Indigenous Hoop dancing, a good dose of laughter, and did we mention exclusive access to play GTA 6.\nWhether you're a comedy fan or just looking for a fun night out, experience Ashwyn Singh and Shabeen Sadiq’s humour to tickle your funny bone! Come hungry and ready to laugh at The Den, Davis campus, on January 8th, from 6:00 P.M. to 8:00 P.M.\nDrop in for a free lunch and meet your elected SSU Board of Directors. Ask questions, share your ideas, and find out how to get involved with the Sheridan Student Union. No registration needed. 🗣️\nThis January, the SSU will be giving away some free produce available on a first-come, first-served! Stock your fridge with some nutritious ingredients, helping you with your financial and physical wellness. Come by, pick up what you need, and take an important step toward strengthening your own food security. ✨\nSwipe right on safety! 💚 Join the SSU for an interactive Wellness Month workshop with award-winning speaker Sabrina Baldini. Explore the world of online dating through fun games, trivia, surveys, and discussions while learning how to navigate dating apps safely and responsibly. Open to all Sheridan students!\nWant the inside scoop on events?\nSign up with your preferred email to find out what's coming up before anyone else!\nDon't worry! We aren’t fans of spam and won't share your information with anyone. Promise.",
@@ -1622,7 +1516,7 @@
       "end_date": "2027-07-23",
       "title": "Theatre Camp at Sheridan",
       "url": "https://www.sheridancollege.ca/events/2027/07/theatre-camp",
-      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&hash=2E36293027CEC0D16631E7B34900A228",
+      "image_url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/images/events/2025/07/theatre-camp/theatre-summer-camp.jpg?rev=60eb30f91a59467eaa39fde531d3d6bb&extension=webp&hash=EBE8578ECD3F62C854D191272300D0F9",
       "list_date_box": {
         "month": "Jul",
         "day": "5"
